@@ -1,0 +1,21 @@
+stages:
+  convert:
+    cmd: python -m src.data.convert
+    deps:
+      - data/raw
+      - src/data/convert.py
+      - src/data/config.py
+      - src/data/validation.py
+      - uv.lock
+    outs:
+      - data/interim
+  prepare:
+    cmd: python -m src.data.prepare
+    deps:
+      - data/interim
+      - src/data/prepare.py
+      - src/data/config.py
+      - src/data/validation.py
+      - uv.lock
+    outs:
+      - data/processed/sessions.parquet

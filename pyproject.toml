@@ -35,6 +35,9 @@ dev = [
     "pytest",
     "ruff",
 ]
+pipeline = [
+    "dvc>=3.67.1",
+]
 
 [tool.uv]
 package = false

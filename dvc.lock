@@ -1,0 +1,61 @@
+schema: '2.0'
+stages:
+  convert:
+    cmd: python -m src.data.convert
+    deps:
+    - path: data/raw
+      hash: md5
+      md5: 4ebc32bd2a1137987c11eb3fb7c9de0e.dir
+      size: 247282212
+      nfiles: 12
+    - path: src/data/config.py
+      hash: md5
+      md5: 1901b8320e4bec9db8aa0ec41210732f
+      size: 1989
+    - path: src/data/convert.py
+      hash: md5
+      md5: 2163a5d39462dd1fd3bab7ee61c6b721
+      size: 1898
+    - path: src/data/validation.py
+      hash: md5
+      md5: a0cd61551e948b987312a5f59f48425f
+      size: 9209
+    - path: uv.lock
+      hash: md5
+      md5: 5a5e9919bd46395d72291d71e444cad3
+      size: 410969
+    outs:
+    - path: data/interim
+      hash: md5
+      md5: 37f18751ee8b2192add9273507b01477.dir
+      size: 114856260
+      nfiles: 12
+  prepare:
+    cmd: python -m src.data.prepare
+    deps:
+    - path: data/interim
+      hash: md5
+      md5: 37f18751ee8b2192add9273507b01477.dir
+      size: 114856260
+      nfiles: 12
+    - path: src/data/config.py
+      hash: md5
+      md5: 1901b8320e4bec9db8aa0ec41210732f
+      size: 1989
+    - path: src/data/prepare.py
+      hash: md5
+      md5: 6019b4b3ae125186c5bb37bf83069c98
+      size: 10233
+    - path: src/data/validation.py
+      hash: md5
+      md5: a0cd61551e948b987312a5f59f48425f
+      size: 9209
+    - path: uv.lock
+      hash: md5
+      md5: 5a5e9919bd46395d72291d71e444cad3
+      size: 410969
+    outs:
+    - path: data/processed/sessions.parquet
+      hash: md5
+      md5: 7301629f469554471cd50259ecfd2d7a
+      size: 174042086
