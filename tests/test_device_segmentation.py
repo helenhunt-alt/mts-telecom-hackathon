@@ -143,3 +143,106 @@ class FlowTests(unittest.TestCase):
         f = composition(pd.DataFrame([row])).iloc[0]
         self.assertAlmostEqual(f.mix_tv, 1)
         self.assertEqual(f.mix_shift, 0)
+
+
+class RegressionTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        rows = []
+        for i in range(32):
+            for day in range(10):
+                for h in range(1 + i % 8):
+                    t = pd.Timestamp("2014-06-01") + pd.Timedelta(
+                        days=day, hours=h + i % 3
+                    )
+                    rows.append((str(i), 1 + (day + h) % (1 + i % 5), t))
+        cls.rows = pd.DataFrame(
+            rows, columns=["device_id", "station_id", "start_time"]
+        )
+        cls.f = features(cls.rows)
+        cls.cut = pd.Timestamp("2014-07-01")
+        cls.model = fit_profiles(cls.f, cls.cut)
+
+    def test_invariant_input_order(self):
+        pd.testing.assert_frame_equal(
+            features(self.rows.sample(frac=1, random_state=8)), self.f
+        )
+
+    def test_invariant_fit_order(self):
+        ref = assign_profiles(self.model, self.f)
+        for seed in range(5):
+            shuffled = self.f.sample(frac=1, random_state=seed)
+            fresh = fit_profiles(shuffled, self.cut)
+            pd.testing.assert_frame_equal(assign_profiles(fresh, self.f), ref)
+
+    def test_empty(self):
+        with self.assertRaises(ValueError):
+            features(self.rows.iloc[:0])
+
+    def test_all_missing_locations(self):
+        f = features(self.rows.assign(station_id=np.nan))
+        self.assertTrue(f.geo_days.eq(0).all())
+        self.assertTrue(
+            assign_profiles(self.model, f).segment.eq(UNKNOWN).all()
+        )
+        pd.testing.assert_frame_equal(f[HOURS], self.f[HOURS])
+
+    def test_one_station(self):
+        f = features(self.rows.assign(station_id=1))
+        self.assertTrue(f.multi_share.eq(0).all())
+        self.assertTrue(f.main_share.eq(1).all())
+        self.assertTrue(f.sites_per_day.eq(1).all())
+
+    def test_minimum_days(self):
+        for count in (4, 5, 9, 10):
+            f = features(self.rows.loc[self.rows.start_time.dt.day <= count])
+            normal = assign_profiles(self.model, f)
+            early = assign_profiles(self.model, f, minimum=5)
+            self.assertTrue(normal.segment.eq(UNKNOWN).eq(count < 10).all())
+            self.assertTrue(early.segment.eq(UNKNOWN).eq(count < 5).all())
+            self.assertTrue(early.provisional.eq(5 <= count < 10).all())
+
+    def test_future_prefix(self):
+        future = self.rows.assign(start_time=self.cut, station_id=999)
+        combined = pd.concat([self.rows, future], ignore_index=True)
+        pd.testing.assert_frame_equal(
+            predict_device_segment(self.model, combined, self.cut),
+            assign_profiles(self.model, self.f),
+        )
+
+    def test_reconstruct_and_validate(self):
+        from device_segmentation import reconstruct
+
+        ref = assign_profiles(self.model, self.f).assign(
+            history_end_exclusive=self.cut
+        )
+        restored = reconstruct(self.f, ref.iloc[::-1])
+        pd.testing.assert_series_equal(
+            assign_profiles(restored, self.f).segment, ref.segment
+        )
+        ref.loc["0", "segment"] = "ошибка"
+        with self.assertRaises(ValueError):
+            reconstruct(self.f, ref)
+
+    def test_no_double_count(self):
+        r = records(
+            [
+                ("x", 1, -10, 1),
+                ("x", 1, -12, 6),
+                ("x", 1, -5, 9),
+                ("x", 2, 14, 50),
+            ]
+        )
+        check = pd.DataFrame(
+            {"start": [pd.Timestamp("2014-10-01 12:00")], "station": [1]}
+        )
+        f = follow_devices(r, check)
+        self.assertEqual(f.loc[0, "previous_ids"], 1)
+        self.assertEqual(f.loc[0, "lost"], 1)
+        self.assertEqual(f.loc[0, "other_start"], 1)
+        r.loc[3, "end_time"] = pd.Timestamp("2014-10-02")
+        pd.testing.assert_frame_equal(f, follow_devices(r, check))
+
+    def test_duplicate_features(self):
+        with self.assertRaises(ValueError):
+            fit_profiles(pd.concat([self.f, self.f]), self.cut)

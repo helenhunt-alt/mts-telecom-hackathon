@@ -43,47 +43,74 @@ def load_rows(source, start, stop):
     return df
 
 
-def features(rows):
-    if rows[["device_id", "start_time"]].isna().any().any():
-        raise ValueError("Пропуски ключа или времени")
-    key = "device_id"
-    rows = rows[[key, "station_id", "start_time"]].copy()
-    rows["day"] = rows.start_time.dt.normalize()
-    rows["hour"] = rows.start_time.dt.hour
-    f = rows.groupby(key, observed=True).agg(
-        days=("day", "nunique"), starts=("hour", "size")
-    )
+def stable_rows(frame):
+    """Фиксировать порядок ID независимо от порядка строк и кодов категорий."""
+    if not frame.index.is_unique:
+        raise ValueError("Повторный ID")
+    return frame.sort_index(key=lambda idx: idx.astype(object))
+
+
+PARTS = ["night", "morning", "daytime", "evening"]
+
+key = "device_id"
+
+
+def time_profile(rows, days, width, names):
+    slots = rows[[key, "day", "hour"]].copy()
+    slots["hour"] = slots.hour // width
     counts = (
-        rows.drop_duplicates([key, "day", "hour"])
+        slots.drop_duplicates()
         .groupby([key, "hour"], observed=True)
         .size()
         .unstack(fill_value=0)
     )
-    h = counts.reindex(columns=range(24), fill_value=0).div(f.days, axis=0)
-    h.columns = HOURS
-    pairs = rows.dropna(subset=["station_id"]).drop_duplicates(
-        [key, "day", "station_id"]
+    counts = counts.reindex(
+        index=days.index, columns=range(len(names)), fill_value=0
     )
-    daily = pairs.groupby([key, "day"], observed=True).size()
-    f["geo_days"] = (
+    counts.columns = names
+    return counts.div(days, axis=0)
+
+
+def features(rows):
+    """Одна строка на ID. Учитываются все старты, включая одновременные."""
+    if rows.empty or rows[[key, "start_time"]].isna().any().any():
+        raise ValueError("Пустая история или пропуски ключа/времени")
+    rows = rows[[key, "station_id", "start_time"]].copy()
+    rows["day"] = rows.start_time.dt.normalize()
+    rows["hour"] = rows.start_time.dt.hour.astype("int8")
+    by_device = rows.groupby(key, observed=True)
+    stats = by_device.agg(
+        days=("day", "nunique"),
+        starts=("day", "size"),
+        geo_rows=("station_id", "count"),
+    )
+    stats["missing_share"] = 1 - stats.geo_rows / stats.starts
+    stats["starts_per_day"] = stats.starts / stats.days
+    points = rows[[key, "day", "station_id"]].dropna().drop_duplicates()
+    daily = points.groupby([key, "day"], observed=True).size()
+    freq = points.groupby([key, "station_id"], observed=True).size()
+    stats["geo_days"] = (
         daily.groupby(level=0, observed=True)
         .size()
-        .reindex(f.index, fill_value=0)
+        .reindex(stats.index, fill_value=0)
     )
-    f["main_share"] = (
-        pairs.groupby([key, "station_id"], observed=True)
-        .size()
-        .groupby(level=0, observed=True)
-        .max()
-        / f.geo_days
+    stats["main_share"] = (
+        freq.groupby(level=0, observed=True).max() / stats.geo_days
     )
-    f["multi_share"] = daily.gt(1).groupby(level=0, observed=True).mean()
-    f["log_sites"] = np.log1p(daily.groupby(level=0, observed=True).mean())
-    return f.join(h)
+    stats["multi_share"] = daily.gt(1).groupby(level=0, observed=True).mean()
+    stats["sites_per_day"] = daily.groupby(level=0, observed=True).mean()
+    stats["log_sites"] = np.log1p(stats.sites_per_day)
+    return stable_rows(
+        stats.join(time_profile(rows, stats.days, 1, HOURS)).join(
+            time_profile(rows, stats.days, 6, PARTS)
+        )
+    )
 
 
 def fit_profiles(frame, stop, minimum=10, seed=42, n_init=15):
-    train = frame.loc[frame.geo_days >= minimum]
+    if minimum < 1:
+        raise ValueError("Минимум один день с координатами")
+    train = stable_rows(frame.loc[frame.geo_days >= minimum])
     if len(train) < 2:
         raise ValueError("Недостаточно устройств")
     bundle = dict(
@@ -172,3 +199,87 @@ def load_model(path):
     if model["sklearn"] != sklearn.__version__:
         raise ValueError("Версия scikit-learn отличается")
     return model
+
+
+def reconstruct(frame, reference, minimum=10):
+    """Обучить на историческом срезе и проверить идентичность меток по ключу."""
+    if (
+        not reference.index.is_unique
+        or not frame.index.is_unique
+        or not frame.index.difference(reference.index).empty
+        or len(frame) != len(reference)
+    ):
+        raise ValueError("Наборы ID не совпадают")
+    if reference.history_end_exclusive.nunique(dropna=False) != 1:
+        raise ValueError("Разные границы обучения")
+    bundle = fit_profiles(
+        frame, reference.history_end_exclusive.iloc[0], minimum
+    )
+    predicted = assign_profiles(bundle, frame)
+    for field in ["profile", "spatial_profile", "segment"]:
+        if (
+            not predicted[field]
+            .eq(reference[field].reindex(frame.index))
+            .all()
+        ):
+            raise ValueError("Не совпадают исторические метки: " + field)
+    return bundle
+
+
+def classified(model, frame, minimum=10):
+    result = assign_profiles(model, frame, minimum)
+    return result.loc[
+        result.geo_days >= minimum, ["profile", "spatial_profile", "segment"]
+    ]
+
+
+def margin_table(bundle, frame):
+    result = assign_profiles(bundle, frame)
+    margins = result[["profile_margin", "spatial_profile_margin"]].copy()
+    margins.columns = ["profile", "spatial_profile"]
+    margins["segment"] = margins.rank(pct=True).min(axis=1)
+    return margins
+
+
+def normalized(frame):
+    values = frame[HOURS].to_numpy()
+    return values / values.sum(axis=1, keepdims=True)
+
+
+def alternatives(sample, bundle):
+    """Фиксированные исторические представления для исследований C и D."""
+    sample = stable_rows(sample)
+    hscale, hmodel = bundle["models"]["profile"][1:3]
+    sscale, smodel = bundle["models"]["spatial_profile"][1:3]
+    shape_scale = StandardScaler().fit(normalized(sample))
+
+    def transform(frame):
+        h = hscale.transform(frame[HOURS]) / np.sqrt(len(HOURS))
+        spatial = sscale.transform(frame[SPACE]) / np.sqrt(len(SPACE))
+        shape = normalized(frame)
+        return {
+            "Один признак": frame[HOURS].sum(axis=1).to_numpy()[:, None],
+            "24 часа": h,
+            "Форма": shape,
+            "Станции": spatial,
+            "Форма + станции": np.column_stack(
+                [shape_scale.transform(shape) / np.sqrt(len(HOURS)), spatial]
+            ),
+            "24 часа + станции": np.column_stack([h, spatial]),
+        }
+
+    fitted = {}
+    original = {"24 часа": hmodel, "Станции": smodel}
+    with threadpool_limits(limits=1):
+        for name, values in transform(sample).items():
+            fitted[name] = (
+                original[name]
+                if name in original
+                else KMeans(
+                    n_clusters=2, n_init=15, random_state=bundle["seed"]
+                ).fit(values)
+            )
+    groups = pd.DataFrame(
+        {name: km.labels_ for name, km in fitted.items()}, index=sample.index
+    )
+    return groups, fitted, transform
