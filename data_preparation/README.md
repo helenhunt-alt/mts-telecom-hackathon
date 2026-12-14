@@ -80,11 +80,11 @@ start_time < t < end_time
 
 | Файл или директория | Назначение |
 |---|---|
-| `src/data/config.py` | Настройки подготовки данных |
-| `src/data/convert.py` | Конвертация XLSX в Parquet |
-| `src/data/prepare.py` | Формирование общего датасета |
-| `src/data/validation.py` | Проверки данных |
-| `tests/` | Автоматические тесты |
+| `data_preparation/src/config.py` | Настройки подготовки данных |
+| `data_preparation/src/convert.py` | Конвертация XLSX в Parquet |
+| `data_preparation/src/prepare.py` | Формирование общего датасета |
+| `data_preparation/src/validation.py` | Проверки данных |
+| `data_preparation/tests/` | Автоматические тесты |
 | `dvc.yaml` | Описание этапов пайплайна, зависимостей и результатов |
 | `dvc.lock` | Зафиксированное состояние зависимостей и результатов |
 
@@ -124,8 +124,8 @@ DVC используется локально, без удалённого хр�
 
 ```bash
 uv sync --locked
-uv run python -m src.data.convert
-uv run python -m src.data.prepare
+uv run python -m data_preparation.src.convert
+uv run python -m data_preparation.src.prepare
 ```
 
 Если промежуточные файлы Parquet уже подготовлены, этап конвертации можно пропустить.
@@ -133,7 +133,7 @@ uv run python -m src.data.prepare
 ### Запуск тестов
 
 ```bash
-uv run python -m pytest -q
+uv run python -m pytest data_preparation/tests -q
 ```
 
 ## 5. Контроль качества
@@ -162,6 +162,6 @@ uv run python -m pytest -q
 
 ## 6. Связанные документы
 
-- [Предварительный анализ данных](../notebooks/00_data_audit.ipynb)
-- [Подготовленный датасет](data_dictionary.md)
-- [Особенности и ограничения данных](data_limitations.md)
+- [Предварительный анализ данных](notebooks/00_data_audit.ipynb)
+- [Подготовленный датасет](../docs/data_dictionary.md)
+- [Особенности и ограничения данных](../docs/data_limitations.md)

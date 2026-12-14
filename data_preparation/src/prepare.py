@@ -7,7 +7,7 @@ from time import perf_counter
 import numpy as np
 import pandas as pd
 
-from src.data.config import (
+from data_preparation.src.config import (
     COLUMN_MAPPING,
     COORDINATE_COLUMNS,
     DEDUPLICATION_COLUMNS,
@@ -23,7 +23,7 @@ from src.data.config import (
     RAW_COLUMNS,
     SOURCE_FILE_COLUMN,
 )
-from src.data.validation import (
+from data_preparation.src.validation import (
     checked_integer,
     find_input_files,
     validate_processed_data,

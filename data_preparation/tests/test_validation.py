@@ -5,7 +5,10 @@ from pathlib import Path
 import pandas as pd
 import pytest
 
-from src.data.validation import checked_integer, write_verified_parquet
+from data_preparation.src.validation import (
+    checked_integer,
+    write_verified_parquet,
+)
 
 
 @pytest.mark.parametrize("values", [[128], [-129], [1.5], [float("nan")]])

@@ -5,8 +5,8 @@ from pathlib import Path
 import pandas as pd
 import pytest
 
-from src.data.config import RAW_COLUMNS
-from src.data.convert import convert_to_parquet
+from data_preparation.src.config import RAW_COLUMNS
+from data_preparation.src.convert import convert_to_parquet
 
 
 def test_convert(tmp_path: Path) -> None:

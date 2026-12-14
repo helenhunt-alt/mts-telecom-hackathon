@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from src.data.config import (
+from data_preparation.src.config import (
     COORDINATE_COLUMNS,
     DEDUPLICATION_COLUMNS,
     EXPECTED_ROWS,

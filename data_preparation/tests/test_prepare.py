@@ -6,10 +6,17 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from src.data import prepare
-from src.data.config import PROCESSED_DTYPES, RAW_COLUMNS, SOURCE_FILES
-from src.data.prepare import calculate_active_sessions, transform_data
-from src.data.validation import validate_processed_data
+from data_preparation.src import prepare
+from data_preparation.src.config import (
+    PROCESSED_DTYPES,
+    RAW_COLUMNS,
+    SOURCE_FILES,
+)
+from data_preparation.src.prepare import (
+    calculate_active_sessions,
+    transform_data,
+)
+from data_preparation.src.validation import validate_processed_data
 
 
 def make_raw() -> pd.DataFrame:
@@ -196,7 +203,9 @@ def test_load_source_files(
         path.touch()
     raw = make_raw().loc[[0], list(RAW_COLUMNS)].copy()
     monkeypatch.setattr(prepare, "EXPECTED_ROWS", expected_rows)
-    monkeypatch.setattr("src.data.validation.EXPECTED_ROWS", expected_rows)
+    monkeypatch.setattr(
+        "data_preparation.src.validation.EXPECTED_ROWS", expected_rows
+    )
     monkeypatch.setattr(pd, "read_parquet", lambda *args, **kwargs: raw.copy())
     result = prepare.load_interim_data(tmp_path)
     assert result["source_file"].tolist() == [

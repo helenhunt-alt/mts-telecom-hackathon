@@ -6,8 +6,8 @@ from time import perf_counter
 
 import pandas as pd
 
-from src.data.config import EXPECTED_ROWS, INTERIM_DIR, RAW_DIR
-from src.data.validation import (
+from data_preparation.src.config import EXPECTED_ROWS, INTERIM_DIR, RAW_DIR
+from data_preparation.src.validation import (
     find_input_files,
     validate_raw_structure,
     write_verified_parquet,
