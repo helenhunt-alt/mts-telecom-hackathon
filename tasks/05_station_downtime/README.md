@@ -8,7 +8,7 @@
 
 | Файл или папка | Назначение |
 |---|---|
-| [notebooks/notebook_template.ipynb](notebooks/notebook_template.ipynb) | Краткие итоги и ключевые графики; запускается по сохранённым CSV без обучения |
+| [notebooks/station_downtime_summary.ipynb](notebooks/station_downtime_summary.ipynb) | Краткие итоги и ключевые графики; запускается по сохранённым CSV без обучения |
 | [notebooks/station_downtime_research.ipynb](notebooks/station_downtime_research.ipynb) | EDA, выбор события, проверка гипотез, обучение, октябрьская и ноябрьская оценки |
 | [notebooks/archive/downtime_experiments.ipynb](notebooks/archive/downtime_experiments.ipynb) | История прежних целей: снижение от 6 часов и точные нули от 3 часов |
 | [station_downtime/](station_downtime/) | Расчёт нагрузки, событий, признаков, моделей и метрик |
