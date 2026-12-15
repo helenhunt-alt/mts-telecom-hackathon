@@ -1,0 +1,14 @@
+weekend,reason,events
+False,neither,748
+False,retained,361
+False,added,53
+False,removed_probability,17
+False,removed_mean,15
+False,removed_insufficient_history,4
+True,neither,327
+True,retained,104
+True,added,37
+True,removed_probability,28
+True,removed_insufficient_history,18
+True,removed_mean_and_probability,15
+True,removed_mean,10

@@ -1,0 +1,13 @@
+period,definition,events,complete_events,censored_events,complete_ge3h,complete_ge6h,median_complete_hours,p90_complete_hours
+november,below30_onset_context,7142,7125,17,492,137,0.5,2.25
+november,positive_below30_onset_context,7678,7675,3,0,0,0.25,0.5
+november,zero_all_regular,11989,11958,31,1328,346,0.75,3.0
+november,zero_onset_context,5180,5171,9,303,82,0.5,2.0
+october,below30_onset_context,8750,8689,61,602,167,0.5,2.25
+october,positive_below30_onset_context,9272,9269,3,1,0,0.25,0.5
+october,zero_all_regular,13663,13193,470,1244,354,0.5,2.75
+october,zero_onset_context,6075,6012,63,357,101,0.5,2.0
+train,below30_onset_context,38167,38167,0,2150,466,0.5,2.0
+train,positive_below30_onset_context,41232,41232,0,6,1,0.25,0.5
+train,zero_all_regular,46981,46970,11,2982,630,0.5,2.25
+train,zero_onset_context,24747,24747,0,1159,245,0.5,1.75

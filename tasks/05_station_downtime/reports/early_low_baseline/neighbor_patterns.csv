@@ -1,0 +1,5 @@
+any_falling,any_rising,size,mean
+False,False,495,0.3575757575757576
+False,True,2062,0.3516003879728419
+True,False,1873,0.3416978109983983
+True,True,4542,0.3203434610303831

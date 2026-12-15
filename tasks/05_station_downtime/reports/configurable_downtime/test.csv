@@ -1,0 +1,2 @@
+config,split,feature_window_minutes,long_downtime_hours,alert_threshold,candidates,regression_events,classification_events,mae_hours,long_mae_hours,baseline_mae_hours,ap,baseline_ap,precision,recall,f2,alerts,false_alerts,positive_fraction
+w15_long3p0_prob0p4,test,15,3.0,0.4,20314,20304,20305,0.3801422366346138,4.520934218060529,0.3578942572892041,0.08818082986178974,0.01974883033735533,0.0,0.0,0.0,1,1,0.01974883033735533

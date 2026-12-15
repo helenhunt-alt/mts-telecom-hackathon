@@ -1,0 +1,5 @@
+rule,alerts,hourly_found,hourly_kept_from_baseline,rare_found,short_rare_found,short_rare_added,rare_unknown
+hour,994,735,735,209,0,0,12
+hour_or_p95,994,735,735,209,0,0,12
+p95,994,678,375,257,0,0,19
+hour_and_p95,994,678,375,257,0,0,19
