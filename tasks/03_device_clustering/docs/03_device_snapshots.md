@@ -2,14 +2,14 @@
 
 Одна строка на пару `device_id` и `d03_as_of`. Граница — полночь первого дня месяца решения по локальным меткам журнала. Полный файл содержит 45 765 строк и 48 столбцов, включая ключи и служебные поля. Подходит для прогноза по конкретному устройству. Для модели станции сначала нужна агрегация по устройствам, известным к моменту решения.
 
-## Создание в ветке задачи 03
+## Создание помесячных признаков
 
-Нужны общий `data/processed/sessions.parquet`, модуль `src/device_segmentation.py` из задачи 03 и зависимости проекта. Из корня репозитория выполнить
+Нужны общий `data/processed/sessions.parquet`, модули [профилей](../src/device_segmentation.py) и [срезов](../src/device_snapshots.py) и зависимости проекта. Из корня репозитория выполнить
 
 ```bash
 uv sync --locked
-uv run python -m unittest discover -s tests -p "test_device_snapshots.py" -v
-uv run python -m src.device_snapshots
+uv run python -m unittest discover -s tasks/03_device_clustering/tests -p "test_device_snapshots.py" -v
+uv run python tasks/03_device_clustering/src/device_snapshots.py
 ```
 
 Команда создаёт или обновляет только `data/processed/device_clustering/device_monthly.parquet`. Хранить таблицу вместе с данными проекта вне Git. Коллеге с готовой таблицей достаточно pandas и pyarrow для обычного левого соединения по двум ключам. Для функции attach нужны оба модуля.
@@ -19,8 +19,13 @@ uv run python -m src.device_snapshots
 В таблице `events` столбец `decision_time` обозначает момент выдачи прогноза. Например, для прогноза длительности в момент старта можно указать `when="start_time"`. При прогнозе следующей станции нельзя брать время будущего подключения.
 
 ```python
+import sys
+from pathlib import Path
+
 import pandas as pd
-from src.device_snapshots import attach
+
+sys.path.insert(0, str(Path("tasks/03_device_clustering/src").resolve()))
+from device_snapshots import attach
 
 table = pd.read_parquet("data/processed/device_clustering/device_monthly.parquet")
 cols = [

@@ -6,14 +6,14 @@
 
 ## Воспроизведение
 
-Требуются Python 3.12, uv, зависимости проекта и подготовленный журнал [по общей инструкции](data_preparation.md). Входной файл должен находиться в `data/processed/sessions.parquet`. Команды выполняются из корня репозитория.
+Требуются Python 3.12, uv, зависимости проекта и подготовленный журнал [по общей инструкции](../../../data_preparation/README.md). Входной файл должен находиться в `data/processed/sessions.parquet`. Команды выполняются из корня репозитория.
 
 ```bash
 uv sync --locked
-uv run python -m unittest discover -s tests -p "test_device_segmentation.py" -v
+uv run python -m unittest discover -s tasks/03_device_clustering/tests -p "test_device_segmentation.py" -v
 ```
 
-1. Выбрать ядро Jupyter из окружения проекта `.venv`. Рабочий каталог — корень репозитория или `notebooks/`.
+1. Выбрать ядро Jupyter из окружения проекта `.venv`. Рабочий каталог — корень репозитория или `tasks/03_device_clustering/notebooks/`.
 2. Выполнить основной ноутбук сверху вниз. Раздел 13 создаёт или обновляет три таблицы в `data/processed/device_clustering/`. Общий журнал остаётся без изменений.
 3. Открывать дополнительные исследования в отдельных чистых ядрах. После основного расчёта их можно выполнять в любом порядке. Для повторного запуска после замены входного журнала сначала обновить все три таблицы.
 
@@ -25,6 +25,7 @@ uv run python -m unittest discover -s tests -p "test_device_segmentation.py" -v
 | [03c. География и стабильность](../notebooks/03c_geography_and_stability.ipynb) | Географический разброс, близость к границе группы и прогноз следующей станции |
 | [03d. Валидация](../notebooks/03d_validation.ipynb) | Короткая история, проверка на подвыборках, сравнение с одним признаком и сохранение модели |
 | [03e. Сравнение алгоритмов](../notebooks/03e_clustering_benchmark.ipynb) | K-means, гауссова смесь, метод Уорда и HDBSCAN на одинаковых устройствах |
+| [03f. Помесячные признаки](../notebooks/03f_device_snapshots.ipynb) | Независимая сборка признаков для других задач по [инструкции](03_device_snapshots.md) |
 
 Расчёты профилей находятся в [device_segmentation.py](../src/device_segmentation.py), анализ состава и повторных регистраций — в [device_flow.py](../src/device_flow.py). [Модульные тесты](../tests/test_device_segmentation.py) можно выполнять без полного журнала.
 

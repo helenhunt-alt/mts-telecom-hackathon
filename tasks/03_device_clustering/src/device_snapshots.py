@@ -1,4 +1,4 @@
-"""Помесячные признаки задачи 03. Запуск из корня: python -m src.device_snapshots."""
+"""Помесячные признаки задачи 03. Запуск из корня: python tasks/03_device_clustering/src/device_snapshots.py."""
 
 from pathlib import Path
 
@@ -11,7 +11,7 @@ if __package__:
 else:
     import device_segmentation as ds
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[3]
 FIELDS = ["device_id", "start_time", "station_id"]
 KEY = ["device_id", "d03_as_of"]
 GROUPS = ["profile", "spatial_profile", "segment"]
