@@ -29,11 +29,10 @@ experiments = [
 
 [dependency-groups]
 notebook = [
-    "ipykernel",
+    "ipykernel>=7.4.0",
 ]
 
 dev = [
-    "ipykernel>=7.4.0",
     "pytest",
     "ruff",
 ]

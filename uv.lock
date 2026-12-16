@@ -1725,7 +1725,6 @@ experiments = [
 
 [package.dev-dependencies]
 dev = [
-    { name = "ipykernel" },
     { name = "pytest" },
     { name = "ruff" },
 ]
@@ -1755,11 +1754,10 @@ provides-extras = ["boosting", "experiments"]
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "ipykernel", specifier = ">=7.4.0" },
     { name = "pytest" },
     { name = "ruff" },
 ]
-notebook = [{ name = "ipykernel" }]
+notebook = [{ name = "ipykernel", specifier = ">=7.4.0" }]
 pipeline = [{ name = "dvc", specifier = ">=3.67.1" }]
 
 [[package]]
