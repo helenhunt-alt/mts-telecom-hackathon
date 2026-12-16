@@ -44,7 +44,7 @@
 В корне проекта выполнить:
 
 ```bash
-uv sync --locked
+uv sync --locked --all-extras --group pipeline
 ```
 
 В VS Code выбрать интерпретатор и ядро ноутбука из виртуального окружения `.venv`.
