@@ -1,0 +1,4 @@
+network_ratio_threshold,all_anomalous_windows,oct12_anomalous_windows,oct12_anomalous_hours
+0.05,79,79,19.75
+0.1,86,86,21.5
+0.2,91,90,22.5

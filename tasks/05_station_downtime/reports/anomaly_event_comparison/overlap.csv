@@ -1,0 +1,17 @@
+period,has_zero_window,abrupt,sustained,episodes
+october,False,False,False,3284
+october,False,False,True,109
+october,False,True,False,460
+october,False,True,True,15
+october,True,False,False,1967
+october,True,False,True,2495
+october,True,True,False,308
+october,True,True,True,379
+train,False,False,False,14652
+train,False,False,True,527
+train,False,True,False,1784
+train,False,True,True,31
+train,True,False,False,7744
+train,True,False,True,9065
+train,True,True,False,1025
+train,True,True,True,1302

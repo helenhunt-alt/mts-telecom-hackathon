@@ -1,0 +1,7 @@
+period,scope,labelled,positive,positive_pct,unknown
+train,all_low,36107,10920,30.243443099675964,
+train,abrupt,4137,1331,32.173072274595114,
+train,abrupt_away_logging,3522,1110,31.51618398637138,5.0
+october,all_low,8979,2998,33.38901882169507,
+october,abrupt,1156,394,34.083044982698965,
+october,abrupt_away_logging,1002,329,32.83433133732535,4.0

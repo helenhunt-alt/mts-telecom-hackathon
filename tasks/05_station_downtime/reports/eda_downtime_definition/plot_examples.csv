@@ -1,0 +1,4 @@
+station_id,first,last,example
+4,2014-06-22 12:30:00,2014-06-23 13:45:00,zero_with_context
+4,2014-06-08 04:15:00,2014-06-09 05:15:00,positive_below30_with_context
+97,2014-09-01 00:00:00,2014-09-04 00:00:00,rare_station

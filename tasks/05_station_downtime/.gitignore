@@ -1,0 +1,7 @@
+/artifacts/
+# Event-level derived datasets can be regenerated; publish aggregate metrics/figures.
+/reports/**/*.parquet
+/reports/**/onset_event_review.csv
+/reports/**/regular_event_review.csv
+/reports/**/episode_daytype_comparison.csv
+/reports/**/two_stage_october_events.csv

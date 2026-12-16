@@ -1,0 +1,5 @@
+example,station_id,definition,start,end,start_index,end_index,right_censored,duration_minutes,observed_minutes,expected_at_onset,previous_load,onset_load,minimum_ratio,zero_window_fraction,abrupt,sustained,night_start,near_logging,detection_time,period
+Ночной ноль: кандидат без признака резкого обрыва,521,zero,2014-06-26 01:45:00,2014-06-26 02:45:00,2407,2411,False,60.0,60,2.5025925925925927,0.6944444444444444,0.0,0.0,1.0,False,True,True,False,2014-06-26 02:00:00,train
+Резкий обрыв и продолжительное снижение,785,low,2014-07-19 00:45:00,2014-07-19 02:45:00,4611,4619,False,120.0,120,1.2673611111111112,1.0,0.03,0.0,0.875,True,True,True,False,2014-07-19 01:00:00,train
+Устойчивое снижение при сохраняющейся активности,1485,low,2014-08-15 19:15:00,2014-08-15 20:30:00,7277,7282,False,75.0,75,3.1175555555555556,1.6166666666666667,0.74,0.12748375308847038,0.0,False,True,False,False,2014-08-15 19:30:00,train
+Кандидат рядом с техническим временем выгрузки,979,low,2014-06-13 22:45:00,2014-06-13 23:45:00,1243,1247,False,60.0,60,1.8119753086419754,0.8077777777777778,0.0,0.0,0.5,False,True,False,True,2014-06-13 23:00:00,train

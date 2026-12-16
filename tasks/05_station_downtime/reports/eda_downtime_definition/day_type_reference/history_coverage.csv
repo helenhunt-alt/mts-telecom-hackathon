@@ -1,0 +1,7 @@
+period,weekend,available_windows,pooled_history_windows,typed_history_windows,pooled_history_pct,typed_history_pct
+november,False,220800,220800,220800,100.0,100.0
+november,True,99357,99357,99357,100.0,100.0
+october,False,253920,253920,253920,100.0,100.0
+october,True,78430,78430,78430,100.0,100.0
+train,False,960433,905233,883153,94.25259232033885,91.95362924847439
+train,True,386055,363975,308775,94.28060768543342,79.98212689901698

@@ -1,0 +1,11 @@
+model,budget,true_alerts,false_alerts
+devices_logistic,100,179,100
+devices_logistic,200,348,200
+devices_logistic,329,520,329
+devices_logistic,500,730,500
+devices_logistic,1000,1183,1000
+devices_and_neighbors_logistic,100,184,100
+devices_and_neighbors_logistic,200,328,200
+devices_and_neighbors_logistic,329,513,329
+devices_and_neighbors_logistic,500,713,500
+devices_and_neighbors_logistic,1000,1176,1000
