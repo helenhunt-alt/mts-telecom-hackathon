@@ -6,6 +6,7 @@ description = "Machine learning for telecom data analysis"
 requires-python = ">=3.12,<3.14"
 
 dependencies = [
+    "folium>=1.0.0",
     "matplotlib==3.10.0",
     "numpy==2.4.6",
     "openpyxl==3.1.5",
@@ -32,6 +33,7 @@ notebook = [
 ]
 
 dev = [
+    "ipykernel>=7.4.0",
     "pytest",
     "ruff",
 ]
