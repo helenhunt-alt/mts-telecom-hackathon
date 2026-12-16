@@ -1,0 +1,1575 @@
+method,family,feature,position,trees,params
+ridge_12,ridge,activity_mean_14d,1,,{}
+ridge_12,ridge,activity_mean_30d,2,,{}
+ridge_12,ridge,activity_mean_60d,3,,{}
+ridge_12,ridge,activity_std_30d,4,,{}
+ridge_12,ridge,activity_positive_rate_30d,5,,{}
+ridge_12,ridge,hour_mean_30d,6,,{}
+ridge_12,ridge,hour_mean_shrink_30d,7,,{}
+ridge_12,ridge,day_type_hour_mean_shrink_30d,8,,{}
+ridge_12,ridge,hour_sin,9,,{}
+ridge_12,ridge,hour_cos,10,,{}
+ridge_12,ridge,is_weekend,11,,{}
+ridge_12,ridge,history_window_coverage_30d,12,,{}
+ridge_99,ridge,activity_mean_14d,1,,{}
+ridge_99,ridge,activity_median_14d,2,,{}
+ridge_99,ridge,activity_std_14d,3,,{}
+ridge_99,ridge,activity_p90_14d,4,,{}
+ridge_99,ridge,activity_positive_rate_14d,5,,{}
+ridge_99,ridge,activity_positive_mean_14d,6,,{}
+ridge_99,ridge,peak_mean_14d,7,,{}
+ridge_99,ridge,peak_max_14d,8,,{}
+ridge_99,ridge,activity_mean_30d,9,,{}
+ridge_99,ridge,activity_median_30d,10,,{}
+ridge_99,ridge,activity_std_30d,11,,{}
+ridge_99,ridge,activity_p90_30d,12,,{}
+ridge_99,ridge,activity_positive_rate_30d,13,,{}
+ridge_99,ridge,activity_positive_mean_30d,14,,{}
+ridge_99,ridge,peak_mean_30d,15,,{}
+ridge_99,ridge,peak_max_30d,16,,{}
+ridge_99,ridge,activity_mean_60d,17,,{}
+ridge_99,ridge,activity_median_60d,18,,{}
+ridge_99,ridge,activity_std_60d,19,,{}
+ridge_99,ridge,activity_p90_60d,20,,{}
+ridge_99,ridge,activity_positive_rate_60d,21,,{}
+ridge_99,ridge,activity_positive_mean_60d,22,,{}
+ridge_99,ridge,peak_mean_60d,23,,{}
+ridge_99,ridge,peak_max_60d,24,,{}
+ridge_99,ridge,history_known_hours_14d,25,,{}
+ridge_99,ridge,history_positive_hours_14d,26,,{}
+ridge_99,ridge,history_active_days_14d,27,,{}
+ridge_99,ridge,history_window_coverage_14d,28,,{}
+ridge_99,ridge,history_known_hours_30d,29,,{}
+ridge_99,ridge,history_positive_hours_30d,30,,{}
+ridge_99,ridge,history_active_days_30d,31,,{}
+ridge_99,ridge,history_window_coverage_30d,32,,{}
+ridge_99,ridge,history_known_hours_60d,33,,{}
+ridge_99,ridge,history_positive_hours_60d,34,,{}
+ridge_99,ridge,history_active_days_60d,35,,{}
+ridge_99,ridge,history_window_coverage_60d,36,,{}
+ridge_99,ridge,station_age_days,37,,{}
+ridge_99,ridge,activity_mean_delta_14d_30d,38,,{}
+ridge_99,ridge,activity_positive_rate_delta_14d_30d,39,,{}
+ridge_99,ridge,activity_mean_delta_30d_60d,40,,{}
+ridge_99,ridge,activity_positive_rate_delta_30d_60d,41,,{}
+ridge_99,ridge,hour_mean_30d,42,,{}
+ridge_99,ridge,hour_median_30d,43,,{}
+ridge_99,ridge,hour_std_30d,44,,{}
+ridge_99,ridge,hour_p90_30d,45,,{}
+ridge_99,ridge,hour_positive_rate_30d,46,,{}
+ridge_99,ridge,hour_positive_mean_30d,47,,{}
+ridge_99,ridge,hour_known_hours_30d,48,,{}
+ridge_99,ridge,hour_positive_hours_30d,49,,{}
+ridge_99,ridge,hour_mean_60d,50,,{}
+ridge_99,ridge,hour_median_60d,51,,{}
+ridge_99,ridge,hour_std_60d,52,,{}
+ridge_99,ridge,hour_p90_60d,53,,{}
+ridge_99,ridge,hour_positive_rate_60d,54,,{}
+ridge_99,ridge,hour_positive_mean_60d,55,,{}
+ridge_99,ridge,hour_known_hours_60d,56,,{}
+ridge_99,ridge,hour_positive_hours_60d,57,,{}
+ridge_99,ridge,day_type_hour_mean_30d,58,,{}
+ridge_99,ridge,day_type_hour_median_30d,59,,{}
+ridge_99,ridge,day_type_hour_std_30d,60,,{}
+ridge_99,ridge,day_type_hour_p90_30d,61,,{}
+ridge_99,ridge,day_type_hour_positive_rate_30d,62,,{}
+ridge_99,ridge,day_type_hour_positive_mean_30d,63,,{}
+ridge_99,ridge,day_type_hour_known_hours_30d,64,,{}
+ridge_99,ridge,day_type_hour_positive_hours_30d,65,,{}
+ridge_99,ridge,hour_mean_shrink_30d,66,,{}
+ridge_99,ridge,day_type_hour_mean_shrink_30d,67,,{}
+ridge_99,ridge,session_starts_mean_30d,68,,{}
+ridge_99,ridge,session_ends_mean_30d,69,,{}
+ridge_99,ridge,active_devices_mean_30d,70,,{}
+ridge_99,ridge,unique_devices_hour_mean_30d,71,,{}
+ridge_99,ridge,unique_devices_window_30d,72,,{}
+ridge_99,ridge,duration_count_30d,73,,{}
+ridge_99,ridge,duration_mean_seconds_30d,74,,{}
+ridge_99,ridge,duration_median_seconds_30d,75,,{}
+ridge_99,ridge,duration_std_seconds_30d,76,,{}
+ridge_99,ridge,duration_p90_seconds_30d,77,,{}
+ridge_99,ridge,hour_duration_count_30d,78,,{}
+ridge_99,ridge,hour_duration_mean_seconds_30d,79,,{}
+ridge_99,ridge,hour_duration_median_seconds_30d,80,,{}
+ridge_99,ridge,hour,81,,{}
+ridge_99,ridge,day_of_week,82,,{}
+ridge_99,ridge,is_weekend,83,,{}
+ridge_99,ridge,hour_sin,84,,{}
+ridge_99,ridge,hour_cos,85,,{}
+ridge_99,ridge,dow_sin,86,,{}
+ridge_99,ridge,dow_cos,87,,{}
+ridge_99,ridge,latitude,88,,{}
+ridge_99,ridge,longitude,89,,{}
+ridge_99,ridge,spatial_nearest_distance_km,90,,{}
+ridge_99,ridge,spatial_5th_distance_km,91,,{}
+ridge_99,ridge,spatial_neighbors_500m,92,,{}
+ridge_99,ridge,spatial_neighbors_2km,93,,{}
+ridge_99,ridge,neighbor_activity_mean_30d,94,,{}
+ridge_99,ridge,neighbor_activity_std_30d,95,,{}
+ridge_99,ridge,neighbor_positive_rate_mean_30d,96,,{}
+ridge_99,ridge,neighbor_history_count_30d,97,,{}
+ridge_99,ridge,neighbor_day_type_hour_mean_shrink_30d,98,,{}
+ridge_99,ridge,neighbor_day_type_hour_std_shrink_30d,99,,{}
+lgb_12,lgb,activity_mean_14d,1,,{}
+lgb_12,lgb,activity_mean_30d,2,,{}
+lgb_12,lgb,activity_mean_60d,3,,{}
+lgb_12,lgb,activity_std_30d,4,,{}
+lgb_12,lgb,activity_positive_rate_30d,5,,{}
+lgb_12,lgb,hour_mean_30d,6,,{}
+lgb_12,lgb,hour_mean_shrink_30d,7,,{}
+lgb_12,lgb,day_type_hour_mean_shrink_30d,8,,{}
+lgb_12,lgb,hour_sin,9,,{}
+lgb_12,lgb,hour_cos,10,,{}
+lgb_12,lgb,is_weekend,11,,{}
+lgb_12,lgb,history_window_coverage_30d,12,,{}
+lgb_99,lgb,activity_mean_14d,1,,{}
+lgb_99,lgb,activity_median_14d,2,,{}
+lgb_99,lgb,activity_std_14d,3,,{}
+lgb_99,lgb,activity_p90_14d,4,,{}
+lgb_99,lgb,activity_positive_rate_14d,5,,{}
+lgb_99,lgb,activity_positive_mean_14d,6,,{}
+lgb_99,lgb,peak_mean_14d,7,,{}
+lgb_99,lgb,peak_max_14d,8,,{}
+lgb_99,lgb,activity_mean_30d,9,,{}
+lgb_99,lgb,activity_median_30d,10,,{}
+lgb_99,lgb,activity_std_30d,11,,{}
+lgb_99,lgb,activity_p90_30d,12,,{}
+lgb_99,lgb,activity_positive_rate_30d,13,,{}
+lgb_99,lgb,activity_positive_mean_30d,14,,{}
+lgb_99,lgb,peak_mean_30d,15,,{}
+lgb_99,lgb,peak_max_30d,16,,{}
+lgb_99,lgb,activity_mean_60d,17,,{}
+lgb_99,lgb,activity_median_60d,18,,{}
+lgb_99,lgb,activity_std_60d,19,,{}
+lgb_99,lgb,activity_p90_60d,20,,{}
+lgb_99,lgb,activity_positive_rate_60d,21,,{}
+lgb_99,lgb,activity_positive_mean_60d,22,,{}
+lgb_99,lgb,peak_mean_60d,23,,{}
+lgb_99,lgb,peak_max_60d,24,,{}
+lgb_99,lgb,history_known_hours_14d,25,,{}
+lgb_99,lgb,history_positive_hours_14d,26,,{}
+lgb_99,lgb,history_active_days_14d,27,,{}
+lgb_99,lgb,history_window_coverage_14d,28,,{}
+lgb_99,lgb,history_known_hours_30d,29,,{}
+lgb_99,lgb,history_positive_hours_30d,30,,{}
+lgb_99,lgb,history_active_days_30d,31,,{}
+lgb_99,lgb,history_window_coverage_30d,32,,{}
+lgb_99,lgb,history_known_hours_60d,33,,{}
+lgb_99,lgb,history_positive_hours_60d,34,,{}
+lgb_99,lgb,history_active_days_60d,35,,{}
+lgb_99,lgb,history_window_coverage_60d,36,,{}
+lgb_99,lgb,station_age_days,37,,{}
+lgb_99,lgb,activity_mean_delta_14d_30d,38,,{}
+lgb_99,lgb,activity_positive_rate_delta_14d_30d,39,,{}
+lgb_99,lgb,activity_mean_delta_30d_60d,40,,{}
+lgb_99,lgb,activity_positive_rate_delta_30d_60d,41,,{}
+lgb_99,lgb,hour_mean_30d,42,,{}
+lgb_99,lgb,hour_median_30d,43,,{}
+lgb_99,lgb,hour_std_30d,44,,{}
+lgb_99,lgb,hour_p90_30d,45,,{}
+lgb_99,lgb,hour_positive_rate_30d,46,,{}
+lgb_99,lgb,hour_positive_mean_30d,47,,{}
+lgb_99,lgb,hour_known_hours_30d,48,,{}
+lgb_99,lgb,hour_positive_hours_30d,49,,{}
+lgb_99,lgb,hour_mean_60d,50,,{}
+lgb_99,lgb,hour_median_60d,51,,{}
+lgb_99,lgb,hour_std_60d,52,,{}
+lgb_99,lgb,hour_p90_60d,53,,{}
+lgb_99,lgb,hour_positive_rate_60d,54,,{}
+lgb_99,lgb,hour_positive_mean_60d,55,,{}
+lgb_99,lgb,hour_known_hours_60d,56,,{}
+lgb_99,lgb,hour_positive_hours_60d,57,,{}
+lgb_99,lgb,day_type_hour_mean_30d,58,,{}
+lgb_99,lgb,day_type_hour_median_30d,59,,{}
+lgb_99,lgb,day_type_hour_std_30d,60,,{}
+lgb_99,lgb,day_type_hour_p90_30d,61,,{}
+lgb_99,lgb,day_type_hour_positive_rate_30d,62,,{}
+lgb_99,lgb,day_type_hour_positive_mean_30d,63,,{}
+lgb_99,lgb,day_type_hour_known_hours_30d,64,,{}
+lgb_99,lgb,day_type_hour_positive_hours_30d,65,,{}
+lgb_99,lgb,hour_mean_shrink_30d,66,,{}
+lgb_99,lgb,day_type_hour_mean_shrink_30d,67,,{}
+lgb_99,lgb,session_starts_mean_30d,68,,{}
+lgb_99,lgb,session_ends_mean_30d,69,,{}
+lgb_99,lgb,active_devices_mean_30d,70,,{}
+lgb_99,lgb,unique_devices_hour_mean_30d,71,,{}
+lgb_99,lgb,unique_devices_window_30d,72,,{}
+lgb_99,lgb,duration_count_30d,73,,{}
+lgb_99,lgb,duration_mean_seconds_30d,74,,{}
+lgb_99,lgb,duration_median_seconds_30d,75,,{}
+lgb_99,lgb,duration_std_seconds_30d,76,,{}
+lgb_99,lgb,duration_p90_seconds_30d,77,,{}
+lgb_99,lgb,hour_duration_count_30d,78,,{}
+lgb_99,lgb,hour_duration_mean_seconds_30d,79,,{}
+lgb_99,lgb,hour_duration_median_seconds_30d,80,,{}
+lgb_99,lgb,hour,81,,{}
+lgb_99,lgb,day_of_week,82,,{}
+lgb_99,lgb,is_weekend,83,,{}
+lgb_99,lgb,hour_sin,84,,{}
+lgb_99,lgb,hour_cos,85,,{}
+lgb_99,lgb,dow_sin,86,,{}
+lgb_99,lgb,dow_cos,87,,{}
+lgb_99,lgb,latitude,88,,{}
+lgb_99,lgb,longitude,89,,{}
+lgb_99,lgb,spatial_nearest_distance_km,90,,{}
+lgb_99,lgb,spatial_5th_distance_km,91,,{}
+lgb_99,lgb,spatial_neighbors_500m,92,,{}
+lgb_99,lgb,spatial_neighbors_2km,93,,{}
+lgb_99,lgb,neighbor_activity_mean_30d,94,,{}
+lgb_99,lgb,neighbor_activity_std_30d,95,,{}
+lgb_99,lgb,neighbor_positive_rate_mean_30d,96,,{}
+lgb_99,lgb,neighbor_history_count_30d,97,,{}
+lgb_99,lgb,neighbor_day_type_hour_mean_shrink_30d,98,,{}
+lgb_99,lgb,neighbor_day_type_hour_std_shrink_30d,99,,{}
+cat_12,cat,activity_mean_14d,1,,{}
+cat_12,cat,activity_mean_30d,2,,{}
+cat_12,cat,activity_mean_60d,3,,{}
+cat_12,cat,activity_std_30d,4,,{}
+cat_12,cat,activity_positive_rate_30d,5,,{}
+cat_12,cat,hour_mean_30d,6,,{}
+cat_12,cat,hour_mean_shrink_30d,7,,{}
+cat_12,cat,day_type_hour_mean_shrink_30d,8,,{}
+cat_12,cat,hour_sin,9,,{}
+cat_12,cat,hour_cos,10,,{}
+cat_12,cat,is_weekend,11,,{}
+cat_12,cat,history_window_coverage_30d,12,,{}
+cat_99,cat,activity_mean_14d,1,,{}
+cat_99,cat,activity_median_14d,2,,{}
+cat_99,cat,activity_std_14d,3,,{}
+cat_99,cat,activity_p90_14d,4,,{}
+cat_99,cat,activity_positive_rate_14d,5,,{}
+cat_99,cat,activity_positive_mean_14d,6,,{}
+cat_99,cat,peak_mean_14d,7,,{}
+cat_99,cat,peak_max_14d,8,,{}
+cat_99,cat,activity_mean_30d,9,,{}
+cat_99,cat,activity_median_30d,10,,{}
+cat_99,cat,activity_std_30d,11,,{}
+cat_99,cat,activity_p90_30d,12,,{}
+cat_99,cat,activity_positive_rate_30d,13,,{}
+cat_99,cat,activity_positive_mean_30d,14,,{}
+cat_99,cat,peak_mean_30d,15,,{}
+cat_99,cat,peak_max_30d,16,,{}
+cat_99,cat,activity_mean_60d,17,,{}
+cat_99,cat,activity_median_60d,18,,{}
+cat_99,cat,activity_std_60d,19,,{}
+cat_99,cat,activity_p90_60d,20,,{}
+cat_99,cat,activity_positive_rate_60d,21,,{}
+cat_99,cat,activity_positive_mean_60d,22,,{}
+cat_99,cat,peak_mean_60d,23,,{}
+cat_99,cat,peak_max_60d,24,,{}
+cat_99,cat,history_known_hours_14d,25,,{}
+cat_99,cat,history_positive_hours_14d,26,,{}
+cat_99,cat,history_active_days_14d,27,,{}
+cat_99,cat,history_window_coverage_14d,28,,{}
+cat_99,cat,history_known_hours_30d,29,,{}
+cat_99,cat,history_positive_hours_30d,30,,{}
+cat_99,cat,history_active_days_30d,31,,{}
+cat_99,cat,history_window_coverage_30d,32,,{}
+cat_99,cat,history_known_hours_60d,33,,{}
+cat_99,cat,history_positive_hours_60d,34,,{}
+cat_99,cat,history_active_days_60d,35,,{}
+cat_99,cat,history_window_coverage_60d,36,,{}
+cat_99,cat,station_age_days,37,,{}
+cat_99,cat,activity_mean_delta_14d_30d,38,,{}
+cat_99,cat,activity_positive_rate_delta_14d_30d,39,,{}
+cat_99,cat,activity_mean_delta_30d_60d,40,,{}
+cat_99,cat,activity_positive_rate_delta_30d_60d,41,,{}
+cat_99,cat,hour_mean_30d,42,,{}
+cat_99,cat,hour_median_30d,43,,{}
+cat_99,cat,hour_std_30d,44,,{}
+cat_99,cat,hour_p90_30d,45,,{}
+cat_99,cat,hour_positive_rate_30d,46,,{}
+cat_99,cat,hour_positive_mean_30d,47,,{}
+cat_99,cat,hour_known_hours_30d,48,,{}
+cat_99,cat,hour_positive_hours_30d,49,,{}
+cat_99,cat,hour_mean_60d,50,,{}
+cat_99,cat,hour_median_60d,51,,{}
+cat_99,cat,hour_std_60d,52,,{}
+cat_99,cat,hour_p90_60d,53,,{}
+cat_99,cat,hour_positive_rate_60d,54,,{}
+cat_99,cat,hour_positive_mean_60d,55,,{}
+cat_99,cat,hour_known_hours_60d,56,,{}
+cat_99,cat,hour_positive_hours_60d,57,,{}
+cat_99,cat,day_type_hour_mean_30d,58,,{}
+cat_99,cat,day_type_hour_median_30d,59,,{}
+cat_99,cat,day_type_hour_std_30d,60,,{}
+cat_99,cat,day_type_hour_p90_30d,61,,{}
+cat_99,cat,day_type_hour_positive_rate_30d,62,,{}
+cat_99,cat,day_type_hour_positive_mean_30d,63,,{}
+cat_99,cat,day_type_hour_known_hours_30d,64,,{}
+cat_99,cat,day_type_hour_positive_hours_30d,65,,{}
+cat_99,cat,hour_mean_shrink_30d,66,,{}
+cat_99,cat,day_type_hour_mean_shrink_30d,67,,{}
+cat_99,cat,session_starts_mean_30d,68,,{}
+cat_99,cat,session_ends_mean_30d,69,,{}
+cat_99,cat,active_devices_mean_30d,70,,{}
+cat_99,cat,unique_devices_hour_mean_30d,71,,{}
+cat_99,cat,unique_devices_window_30d,72,,{}
+cat_99,cat,duration_count_30d,73,,{}
+cat_99,cat,duration_mean_seconds_30d,74,,{}
+cat_99,cat,duration_median_seconds_30d,75,,{}
+cat_99,cat,duration_std_seconds_30d,76,,{}
+cat_99,cat,duration_p90_seconds_30d,77,,{}
+cat_99,cat,hour_duration_count_30d,78,,{}
+cat_99,cat,hour_duration_mean_seconds_30d,79,,{}
+cat_99,cat,hour_duration_median_seconds_30d,80,,{}
+cat_99,cat,hour,81,,{}
+cat_99,cat,day_of_week,82,,{}
+cat_99,cat,is_weekend,83,,{}
+cat_99,cat,hour_sin,84,,{}
+cat_99,cat,hour_cos,85,,{}
+cat_99,cat,dow_sin,86,,{}
+cat_99,cat,dow_cos,87,,{}
+cat_99,cat,latitude,88,,{}
+cat_99,cat,longitude,89,,{}
+cat_99,cat,spatial_nearest_distance_km,90,,{}
+cat_99,cat,spatial_5th_distance_km,91,,{}
+cat_99,cat,spatial_neighbors_500m,92,,{}
+cat_99,cat,spatial_neighbors_2km,93,,{}
+cat_99,cat,neighbor_activity_mean_30d,94,,{}
+cat_99,cat,neighbor_activity_std_30d,95,,{}
+cat_99,cat,neighbor_positive_rate_mean_30d,96,,{}
+cat_99,cat,neighbor_history_count_30d,97,,{}
+cat_99,cat,neighbor_day_type_hour_mean_shrink_30d,98,,{}
+cat_99,cat,neighbor_day_type_hour_std_shrink_30d,99,,{}
+cat_91,cat,activity_mean_14d,1,,{}
+cat_91,cat,activity_median_14d,2,,{}
+cat_91,cat,activity_std_14d,3,,{}
+cat_91,cat,activity_p90_14d,4,,{}
+cat_91,cat,activity_positive_rate_14d,5,,{}
+cat_91,cat,activity_positive_mean_14d,6,,{}
+cat_91,cat,peak_mean_14d,7,,{}
+cat_91,cat,peak_max_14d,8,,{}
+cat_91,cat,activity_mean_30d,9,,{}
+cat_91,cat,activity_median_30d,10,,{}
+cat_91,cat,activity_std_30d,11,,{}
+cat_91,cat,activity_p90_30d,12,,{}
+cat_91,cat,activity_positive_rate_30d,13,,{}
+cat_91,cat,activity_positive_mean_30d,14,,{}
+cat_91,cat,peak_mean_30d,15,,{}
+cat_91,cat,peak_max_30d,16,,{}
+cat_91,cat,activity_mean_60d,17,,{}
+cat_91,cat,activity_median_60d,18,,{}
+cat_91,cat,activity_std_60d,19,,{}
+cat_91,cat,activity_p90_60d,20,,{}
+cat_91,cat,activity_positive_rate_60d,21,,{}
+cat_91,cat,activity_positive_mean_60d,22,,{}
+cat_91,cat,peak_mean_60d,23,,{}
+cat_91,cat,peak_max_60d,24,,{}
+cat_91,cat,history_known_hours_14d,25,,{}
+cat_91,cat,history_positive_hours_14d,26,,{}
+cat_91,cat,history_active_days_14d,27,,{}
+cat_91,cat,history_window_coverage_14d,28,,{}
+cat_91,cat,history_known_hours_30d,29,,{}
+cat_91,cat,history_positive_hours_30d,30,,{}
+cat_91,cat,history_active_days_30d,31,,{}
+cat_91,cat,history_window_coverage_30d,32,,{}
+cat_91,cat,history_known_hours_60d,33,,{}
+cat_91,cat,history_positive_hours_60d,34,,{}
+cat_91,cat,history_active_days_60d,35,,{}
+cat_91,cat,history_window_coverage_60d,36,,{}
+cat_91,cat,station_age_days,37,,{}
+cat_91,cat,activity_mean_delta_14d_30d,38,,{}
+cat_91,cat,activity_positive_rate_delta_14d_30d,39,,{}
+cat_91,cat,activity_mean_delta_30d_60d,40,,{}
+cat_91,cat,activity_positive_rate_delta_30d_60d,41,,{}
+cat_91,cat,hour_mean_30d,42,,{}
+cat_91,cat,hour_median_30d,43,,{}
+cat_91,cat,hour_std_30d,44,,{}
+cat_91,cat,hour_p90_30d,45,,{}
+cat_91,cat,hour_positive_rate_30d,46,,{}
+cat_91,cat,hour_positive_mean_30d,47,,{}
+cat_91,cat,hour_known_hours_30d,48,,{}
+cat_91,cat,hour_positive_hours_30d,49,,{}
+cat_91,cat,hour_mean_60d,50,,{}
+cat_91,cat,hour_median_60d,51,,{}
+cat_91,cat,hour_std_60d,52,,{}
+cat_91,cat,hour_p90_60d,53,,{}
+cat_91,cat,hour_positive_rate_60d,54,,{}
+cat_91,cat,hour_positive_mean_60d,55,,{}
+cat_91,cat,hour_known_hours_60d,56,,{}
+cat_91,cat,hour_positive_hours_60d,57,,{}
+cat_91,cat,day_type_hour_mean_30d,58,,{}
+cat_91,cat,day_type_hour_median_30d,59,,{}
+cat_91,cat,day_type_hour_std_30d,60,,{}
+cat_91,cat,day_type_hour_p90_30d,61,,{}
+cat_91,cat,day_type_hour_positive_rate_30d,62,,{}
+cat_91,cat,day_type_hour_positive_mean_30d,63,,{}
+cat_91,cat,day_type_hour_known_hours_30d,64,,{}
+cat_91,cat,day_type_hour_positive_hours_30d,65,,{}
+cat_91,cat,hour_mean_shrink_30d,66,,{}
+cat_91,cat,day_type_hour_mean_shrink_30d,67,,{}
+cat_91,cat,session_starts_mean_30d,68,,{}
+cat_91,cat,session_ends_mean_30d,69,,{}
+cat_91,cat,active_devices_mean_30d,70,,{}
+cat_91,cat,unique_devices_hour_mean_30d,71,,{}
+cat_91,cat,unique_devices_window_30d,72,,{}
+cat_91,cat,hour,73,,{}
+cat_91,cat,day_of_week,74,,{}
+cat_91,cat,is_weekend,75,,{}
+cat_91,cat,hour_sin,76,,{}
+cat_91,cat,hour_cos,77,,{}
+cat_91,cat,dow_sin,78,,{}
+cat_91,cat,dow_cos,79,,{}
+cat_91,cat,latitude,80,,{}
+cat_91,cat,longitude,81,,{}
+cat_91,cat,spatial_nearest_distance_km,82,,{}
+cat_91,cat,spatial_5th_distance_km,83,,{}
+cat_91,cat,spatial_neighbors_500m,84,,{}
+cat_91,cat,spatial_neighbors_2km,85,,{}
+cat_91,cat,neighbor_activity_mean_30d,86,,{}
+cat_91,cat,neighbor_activity_std_30d,87,,{}
+cat_91,cat,neighbor_positive_rate_mean_30d,88,,{}
+cat_91,cat,neighbor_history_count_30d,89,,{}
+cat_91,cat,neighbor_day_type_hour_mean_shrink_30d,90,,{}
+cat_91,cat,neighbor_day_type_hour_std_shrink_30d,91,,{}
+cat_support,cat,activity_mean_14d,1,,{}
+cat_support,cat,activity_median_14d,2,,{}
+cat_support,cat,activity_std_14d,3,,{}
+cat_support,cat,activity_p90_14d,4,,{}
+cat_support,cat,activity_positive_rate_14d,5,,{}
+cat_support,cat,activity_positive_mean_14d,6,,{}
+cat_support,cat,peak_mean_14d,7,,{}
+cat_support,cat,peak_max_14d,8,,{}
+cat_support,cat,activity_mean_30d,9,,{}
+cat_support,cat,activity_median_30d,10,,{}
+cat_support,cat,activity_std_30d,11,,{}
+cat_support,cat,activity_p90_30d,12,,{}
+cat_support,cat,activity_positive_rate_30d,13,,{}
+cat_support,cat,activity_positive_mean_30d,14,,{}
+cat_support,cat,peak_mean_30d,15,,{}
+cat_support,cat,peak_max_30d,16,,{}
+cat_support,cat,activity_mean_60d,17,,{}
+cat_support,cat,activity_median_60d,18,,{}
+cat_support,cat,activity_std_60d,19,,{}
+cat_support,cat,activity_p90_60d,20,,{}
+cat_support,cat,activity_positive_rate_60d,21,,{}
+cat_support,cat,activity_positive_mean_60d,22,,{}
+cat_support,cat,peak_mean_60d,23,,{}
+cat_support,cat,peak_max_60d,24,,{}
+cat_support,cat,history_known_hours_14d,25,,{}
+cat_support,cat,history_positive_hours_14d,26,,{}
+cat_support,cat,history_active_days_14d,27,,{}
+cat_support,cat,history_window_coverage_14d,28,,{}
+cat_support,cat,history_known_hours_30d,29,,{}
+cat_support,cat,history_positive_hours_30d,30,,{}
+cat_support,cat,history_active_days_30d,31,,{}
+cat_support,cat,history_window_coverage_30d,32,,{}
+cat_support,cat,history_known_hours_60d,33,,{}
+cat_support,cat,history_positive_hours_60d,34,,{}
+cat_support,cat,history_active_days_60d,35,,{}
+cat_support,cat,history_window_coverage_60d,36,,{}
+cat_support,cat,station_age_days,37,,{}
+cat_support,cat,activity_mean_delta_14d_30d,38,,{}
+cat_support,cat,activity_positive_rate_delta_14d_30d,39,,{}
+cat_support,cat,activity_mean_delta_30d_60d,40,,{}
+cat_support,cat,activity_positive_rate_delta_30d_60d,41,,{}
+cat_support,cat,hour_mean_30d,42,,{}
+cat_support,cat,hour_median_30d,43,,{}
+cat_support,cat,hour_std_30d,44,,{}
+cat_support,cat,hour_p90_30d,45,,{}
+cat_support,cat,hour_positive_rate_30d,46,,{}
+cat_support,cat,hour_positive_mean_30d,47,,{}
+cat_support,cat,hour_known_hours_30d,48,,{}
+cat_support,cat,hour_positive_hours_30d,49,,{}
+cat_support,cat,hour_mean_60d,50,,{}
+cat_support,cat,hour_median_60d,51,,{}
+cat_support,cat,hour_std_60d,52,,{}
+cat_support,cat,hour_p90_60d,53,,{}
+cat_support,cat,hour_positive_rate_60d,54,,{}
+cat_support,cat,hour_positive_mean_60d,55,,{}
+cat_support,cat,hour_known_hours_60d,56,,{}
+cat_support,cat,hour_positive_hours_60d,57,,{}
+cat_support,cat,day_type_hour_mean_30d,58,,{}
+cat_support,cat,day_type_hour_median_30d,59,,{}
+cat_support,cat,day_type_hour_std_30d,60,,{}
+cat_support,cat,day_type_hour_p90_30d,61,,{}
+cat_support,cat,day_type_hour_positive_rate_30d,62,,{}
+cat_support,cat,day_type_hour_positive_mean_30d,63,,{}
+cat_support,cat,day_type_hour_known_hours_30d,64,,{}
+cat_support,cat,day_type_hour_positive_hours_30d,65,,{}
+cat_support,cat,hour_mean_shrink_30d,66,,{}
+cat_support,cat,day_type_hour_mean_shrink_30d,67,,{}
+cat_support,cat,session_starts_mean_30d,68,,{}
+cat_support,cat,session_ends_mean_30d,69,,{}
+cat_support,cat,active_devices_mean_30d,70,,{}
+cat_support,cat,unique_devices_hour_mean_30d,71,,{}
+cat_support,cat,unique_devices_window_30d,72,,{}
+cat_support,cat,hour,73,,{}
+cat_support,cat,day_of_week,74,,{}
+cat_support,cat,is_weekend,75,,{}
+cat_support,cat,hour_sin,76,,{}
+cat_support,cat,hour_cos,77,,{}
+cat_support,cat,dow_sin,78,,{}
+cat_support,cat,dow_cos,79,,{}
+cat_support,cat,latitude,80,,{}
+cat_support,cat,longitude,81,,{}
+cat_support,cat,spatial_nearest_distance_km,82,,{}
+cat_support,cat,spatial_5th_distance_km,83,,{}
+cat_support,cat,spatial_neighbors_500m,84,,{}
+cat_support,cat,spatial_neighbors_2km,85,,{}
+cat_support,cat,neighbor_activity_mean_30d,86,,{}
+cat_support,cat,neighbor_activity_std_30d,87,,{}
+cat_support,cat,neighbor_positive_rate_mean_30d,88,,{}
+cat_support,cat,neighbor_history_count_30d,89,,{}
+cat_support,cat,neighbor_day_type_hour_mean_shrink_30d,90,,{}
+cat_support,cat,neighbor_day_type_hour_std_shrink_30d,91,,{}
+cat_support,cat,hours_since_activity,92,,{}
+cat_support,cat,no_activity_30d,93,,{}
+cat_support,cat,active_days_last_week,94,,{}
+cat_support,cat,days_since_active_hour,95,,{}
+cat_support,cat,hour_positive_last_week,96,,{}
+cat_support,cat,hour_week_spread,97,,{}
+cat_support,cat,coverage_without_gap,98,,{}
+cat_extended,cat,activity_mean_14d,1,,{}
+cat_extended,cat,activity_median_14d,2,,{}
+cat_extended,cat,activity_std_14d,3,,{}
+cat_extended,cat,activity_p90_14d,4,,{}
+cat_extended,cat,activity_positive_rate_14d,5,,{}
+cat_extended,cat,activity_positive_mean_14d,6,,{}
+cat_extended,cat,peak_mean_14d,7,,{}
+cat_extended,cat,peak_max_14d,8,,{}
+cat_extended,cat,activity_mean_30d,9,,{}
+cat_extended,cat,activity_median_30d,10,,{}
+cat_extended,cat,activity_std_30d,11,,{}
+cat_extended,cat,activity_p90_30d,12,,{}
+cat_extended,cat,activity_positive_rate_30d,13,,{}
+cat_extended,cat,activity_positive_mean_30d,14,,{}
+cat_extended,cat,peak_mean_30d,15,,{}
+cat_extended,cat,peak_max_30d,16,,{}
+cat_extended,cat,activity_mean_60d,17,,{}
+cat_extended,cat,activity_median_60d,18,,{}
+cat_extended,cat,activity_std_60d,19,,{}
+cat_extended,cat,activity_p90_60d,20,,{}
+cat_extended,cat,activity_positive_rate_60d,21,,{}
+cat_extended,cat,activity_positive_mean_60d,22,,{}
+cat_extended,cat,peak_mean_60d,23,,{}
+cat_extended,cat,peak_max_60d,24,,{}
+cat_extended,cat,history_known_hours_14d,25,,{}
+cat_extended,cat,history_positive_hours_14d,26,,{}
+cat_extended,cat,history_active_days_14d,27,,{}
+cat_extended,cat,history_window_coverage_14d,28,,{}
+cat_extended,cat,history_known_hours_30d,29,,{}
+cat_extended,cat,history_positive_hours_30d,30,,{}
+cat_extended,cat,history_active_days_30d,31,,{}
+cat_extended,cat,history_window_coverage_30d,32,,{}
+cat_extended,cat,history_known_hours_60d,33,,{}
+cat_extended,cat,history_positive_hours_60d,34,,{}
+cat_extended,cat,history_active_days_60d,35,,{}
+cat_extended,cat,history_window_coverage_60d,36,,{}
+cat_extended,cat,station_age_days,37,,{}
+cat_extended,cat,activity_mean_delta_14d_30d,38,,{}
+cat_extended,cat,activity_positive_rate_delta_14d_30d,39,,{}
+cat_extended,cat,activity_mean_delta_30d_60d,40,,{}
+cat_extended,cat,activity_positive_rate_delta_30d_60d,41,,{}
+cat_extended,cat,hour_mean_30d,42,,{}
+cat_extended,cat,hour_median_30d,43,,{}
+cat_extended,cat,hour_std_30d,44,,{}
+cat_extended,cat,hour_p90_30d,45,,{}
+cat_extended,cat,hour_positive_rate_30d,46,,{}
+cat_extended,cat,hour_positive_mean_30d,47,,{}
+cat_extended,cat,hour_known_hours_30d,48,,{}
+cat_extended,cat,hour_positive_hours_30d,49,,{}
+cat_extended,cat,hour_mean_60d,50,,{}
+cat_extended,cat,hour_median_60d,51,,{}
+cat_extended,cat,hour_std_60d,52,,{}
+cat_extended,cat,hour_p90_60d,53,,{}
+cat_extended,cat,hour_positive_rate_60d,54,,{}
+cat_extended,cat,hour_positive_mean_60d,55,,{}
+cat_extended,cat,hour_known_hours_60d,56,,{}
+cat_extended,cat,hour_positive_hours_60d,57,,{}
+cat_extended,cat,day_type_hour_mean_30d,58,,{}
+cat_extended,cat,day_type_hour_median_30d,59,,{}
+cat_extended,cat,day_type_hour_std_30d,60,,{}
+cat_extended,cat,day_type_hour_p90_30d,61,,{}
+cat_extended,cat,day_type_hour_positive_rate_30d,62,,{}
+cat_extended,cat,day_type_hour_positive_mean_30d,63,,{}
+cat_extended,cat,day_type_hour_known_hours_30d,64,,{}
+cat_extended,cat,day_type_hour_positive_hours_30d,65,,{}
+cat_extended,cat,hour_mean_shrink_30d,66,,{}
+cat_extended,cat,day_type_hour_mean_shrink_30d,67,,{}
+cat_extended,cat,session_starts_mean_30d,68,,{}
+cat_extended,cat,session_ends_mean_30d,69,,{}
+cat_extended,cat,active_devices_mean_30d,70,,{}
+cat_extended,cat,unique_devices_hour_mean_30d,71,,{}
+cat_extended,cat,unique_devices_window_30d,72,,{}
+cat_extended,cat,hour,73,,{}
+cat_extended,cat,day_of_week,74,,{}
+cat_extended,cat,is_weekend,75,,{}
+cat_extended,cat,hour_sin,76,,{}
+cat_extended,cat,hour_cos,77,,{}
+cat_extended,cat,dow_sin,78,,{}
+cat_extended,cat,dow_cos,79,,{}
+cat_extended,cat,latitude,80,,{}
+cat_extended,cat,longitude,81,,{}
+cat_extended,cat,spatial_nearest_distance_km,82,,{}
+cat_extended,cat,spatial_5th_distance_km,83,,{}
+cat_extended,cat,spatial_neighbors_500m,84,,{}
+cat_extended,cat,spatial_neighbors_2km,85,,{}
+cat_extended,cat,neighbor_activity_mean_30d,86,,{}
+cat_extended,cat,neighbor_activity_std_30d,87,,{}
+cat_extended,cat,neighbor_positive_rate_mean_30d,88,,{}
+cat_extended,cat,neighbor_history_count_30d,89,,{}
+cat_extended,cat,neighbor_day_type_hour_mean_shrink_30d,90,,{}
+cat_extended,cat,neighbor_day_type_hour_std_shrink_30d,91,,{}
+cat_extended,cat,hours_since_activity,92,,{}
+cat_extended,cat,no_activity_30d,93,,{}
+cat_extended,cat,active_days_last_week,94,,{}
+cat_extended,cat,days_since_active_hour,95,,{}
+cat_extended,cat,hour_positive_last_week,96,,{}
+cat_extended,cat,hour_week_spread,97,,{}
+cat_extended,cat,coverage_without_gap,98,,{}
+cat_extended,cat,weekly_shift,99,,{}
+cat_extended,cat,hour_weekly_shift,100,,{}
+cat_residual,residual,activity_mean_14d,1,,{}
+cat_residual,residual,activity_median_14d,2,,{}
+cat_residual,residual,activity_std_14d,3,,{}
+cat_residual,residual,activity_p90_14d,4,,{}
+cat_residual,residual,activity_positive_rate_14d,5,,{}
+cat_residual,residual,activity_positive_mean_14d,6,,{}
+cat_residual,residual,peak_mean_14d,7,,{}
+cat_residual,residual,peak_max_14d,8,,{}
+cat_residual,residual,activity_mean_30d,9,,{}
+cat_residual,residual,activity_median_30d,10,,{}
+cat_residual,residual,activity_std_30d,11,,{}
+cat_residual,residual,activity_p90_30d,12,,{}
+cat_residual,residual,activity_positive_rate_30d,13,,{}
+cat_residual,residual,activity_positive_mean_30d,14,,{}
+cat_residual,residual,peak_mean_30d,15,,{}
+cat_residual,residual,peak_max_30d,16,,{}
+cat_residual,residual,activity_mean_60d,17,,{}
+cat_residual,residual,activity_median_60d,18,,{}
+cat_residual,residual,activity_std_60d,19,,{}
+cat_residual,residual,activity_p90_60d,20,,{}
+cat_residual,residual,activity_positive_rate_60d,21,,{}
+cat_residual,residual,activity_positive_mean_60d,22,,{}
+cat_residual,residual,peak_mean_60d,23,,{}
+cat_residual,residual,peak_max_60d,24,,{}
+cat_residual,residual,history_known_hours_14d,25,,{}
+cat_residual,residual,history_positive_hours_14d,26,,{}
+cat_residual,residual,history_active_days_14d,27,,{}
+cat_residual,residual,history_window_coverage_14d,28,,{}
+cat_residual,residual,history_known_hours_30d,29,,{}
+cat_residual,residual,history_positive_hours_30d,30,,{}
+cat_residual,residual,history_active_days_30d,31,,{}
+cat_residual,residual,history_window_coverage_30d,32,,{}
+cat_residual,residual,history_known_hours_60d,33,,{}
+cat_residual,residual,history_positive_hours_60d,34,,{}
+cat_residual,residual,history_active_days_60d,35,,{}
+cat_residual,residual,history_window_coverage_60d,36,,{}
+cat_residual,residual,station_age_days,37,,{}
+cat_residual,residual,activity_mean_delta_14d_30d,38,,{}
+cat_residual,residual,activity_positive_rate_delta_14d_30d,39,,{}
+cat_residual,residual,activity_mean_delta_30d_60d,40,,{}
+cat_residual,residual,activity_positive_rate_delta_30d_60d,41,,{}
+cat_residual,residual,hour_mean_30d,42,,{}
+cat_residual,residual,hour_median_30d,43,,{}
+cat_residual,residual,hour_std_30d,44,,{}
+cat_residual,residual,hour_p90_30d,45,,{}
+cat_residual,residual,hour_positive_rate_30d,46,,{}
+cat_residual,residual,hour_positive_mean_30d,47,,{}
+cat_residual,residual,hour_known_hours_30d,48,,{}
+cat_residual,residual,hour_positive_hours_30d,49,,{}
+cat_residual,residual,hour_mean_60d,50,,{}
+cat_residual,residual,hour_median_60d,51,,{}
+cat_residual,residual,hour_std_60d,52,,{}
+cat_residual,residual,hour_p90_60d,53,,{}
+cat_residual,residual,hour_positive_rate_60d,54,,{}
+cat_residual,residual,hour_positive_mean_60d,55,,{}
+cat_residual,residual,hour_known_hours_60d,56,,{}
+cat_residual,residual,hour_positive_hours_60d,57,,{}
+cat_residual,residual,day_type_hour_mean_30d,58,,{}
+cat_residual,residual,day_type_hour_median_30d,59,,{}
+cat_residual,residual,day_type_hour_std_30d,60,,{}
+cat_residual,residual,day_type_hour_p90_30d,61,,{}
+cat_residual,residual,day_type_hour_positive_rate_30d,62,,{}
+cat_residual,residual,day_type_hour_positive_mean_30d,63,,{}
+cat_residual,residual,day_type_hour_known_hours_30d,64,,{}
+cat_residual,residual,day_type_hour_positive_hours_30d,65,,{}
+cat_residual,residual,hour_mean_shrink_30d,66,,{}
+cat_residual,residual,day_type_hour_mean_shrink_30d,67,,{}
+cat_residual,residual,session_starts_mean_30d,68,,{}
+cat_residual,residual,session_ends_mean_30d,69,,{}
+cat_residual,residual,active_devices_mean_30d,70,,{}
+cat_residual,residual,unique_devices_hour_mean_30d,71,,{}
+cat_residual,residual,unique_devices_window_30d,72,,{}
+cat_residual,residual,hour,73,,{}
+cat_residual,residual,day_of_week,74,,{}
+cat_residual,residual,is_weekend,75,,{}
+cat_residual,residual,hour_sin,76,,{}
+cat_residual,residual,hour_cos,77,,{}
+cat_residual,residual,dow_sin,78,,{}
+cat_residual,residual,dow_cos,79,,{}
+cat_residual,residual,latitude,80,,{}
+cat_residual,residual,longitude,81,,{}
+cat_residual,residual,spatial_nearest_distance_km,82,,{}
+cat_residual,residual,spatial_5th_distance_km,83,,{}
+cat_residual,residual,spatial_neighbors_500m,84,,{}
+cat_residual,residual,spatial_neighbors_2km,85,,{}
+cat_residual,residual,neighbor_activity_mean_30d,86,,{}
+cat_residual,residual,neighbor_activity_std_30d,87,,{}
+cat_residual,residual,neighbor_positive_rate_mean_30d,88,,{}
+cat_residual,residual,neighbor_history_count_30d,89,,{}
+cat_residual,residual,neighbor_day_type_hour_mean_shrink_30d,90,,{}
+cat_residual,residual,neighbor_day_type_hour_std_shrink_30d,91,,{}
+cat_residual,residual,hours_since_activity,92,,{}
+cat_residual,residual,no_activity_30d,93,,{}
+cat_residual,residual,active_days_last_week,94,,{}
+cat_residual,residual,days_since_active_hour,95,,{}
+cat_residual,residual,hour_positive_last_week,96,,{}
+cat_residual,residual,hour_week_spread,97,,{}
+cat_residual,residual,coverage_without_gap,98,,{}
+cat_residual,residual,weekly_shift,99,,{}
+cat_residual,residual,hour_weekly_shift,100,,{}
+cat_no_history,cat,duration_count_30d,1,,{}
+cat_no_history,cat,duration_mean_seconds_30d,2,,{}
+cat_no_history,cat,duration_median_seconds_30d,3,,{}
+cat_no_history,cat,duration_std_seconds_30d,4,,{}
+cat_no_history,cat,duration_p90_seconds_30d,5,,{}
+cat_no_history,cat,hour_duration_count_30d,6,,{}
+cat_no_history,cat,hour_duration_mean_seconds_30d,7,,{}
+cat_no_history,cat,hour_duration_median_seconds_30d,8,,{}
+cat_no_history,cat,hour,9,,{}
+cat_no_history,cat,day_of_week,10,,{}
+cat_no_history,cat,is_weekend,11,,{}
+cat_no_history,cat,hour_sin,12,,{}
+cat_no_history,cat,hour_cos,13,,{}
+cat_no_history,cat,dow_sin,14,,{}
+cat_no_history,cat,dow_cos,15,,{}
+cat_no_history,cat,latitude,16,,{}
+cat_no_history,cat,longitude,17,,{}
+cat_no_history,cat,spatial_nearest_distance_km,18,,{}
+cat_no_history,cat,spatial_5th_distance_km,19,,{}
+cat_no_history,cat,spatial_neighbors_500m,20,,{}
+cat_no_history,cat,spatial_neighbors_2km,21,,{}
+cat_no_history,cat,neighbor_activity_mean_30d,22,,{}
+cat_no_history,cat,neighbor_activity_std_30d,23,,{}
+cat_no_history,cat,neighbor_positive_rate_mean_30d,24,,{}
+cat_no_history,cat,neighbor_history_count_30d,25,,{}
+cat_no_history,cat,neighbor_day_type_hour_mean_shrink_30d,26,,{}
+cat_no_history,cat,neighbor_day_type_hour_std_shrink_30d,27,,{}
+cat_no_neighbors,cat,activity_mean_14d,1,,{}
+cat_no_neighbors,cat,activity_median_14d,2,,{}
+cat_no_neighbors,cat,activity_std_14d,3,,{}
+cat_no_neighbors,cat,activity_p90_14d,4,,{}
+cat_no_neighbors,cat,activity_positive_rate_14d,5,,{}
+cat_no_neighbors,cat,activity_positive_mean_14d,6,,{}
+cat_no_neighbors,cat,peak_mean_14d,7,,{}
+cat_no_neighbors,cat,peak_max_14d,8,,{}
+cat_no_neighbors,cat,activity_mean_30d,9,,{}
+cat_no_neighbors,cat,activity_median_30d,10,,{}
+cat_no_neighbors,cat,activity_std_30d,11,,{}
+cat_no_neighbors,cat,activity_p90_30d,12,,{}
+cat_no_neighbors,cat,activity_positive_rate_30d,13,,{}
+cat_no_neighbors,cat,activity_positive_mean_30d,14,,{}
+cat_no_neighbors,cat,peak_mean_30d,15,,{}
+cat_no_neighbors,cat,peak_max_30d,16,,{}
+cat_no_neighbors,cat,activity_mean_60d,17,,{}
+cat_no_neighbors,cat,activity_median_60d,18,,{}
+cat_no_neighbors,cat,activity_std_60d,19,,{}
+cat_no_neighbors,cat,activity_p90_60d,20,,{}
+cat_no_neighbors,cat,activity_positive_rate_60d,21,,{}
+cat_no_neighbors,cat,activity_positive_mean_60d,22,,{}
+cat_no_neighbors,cat,peak_mean_60d,23,,{}
+cat_no_neighbors,cat,peak_max_60d,24,,{}
+cat_no_neighbors,cat,history_known_hours_14d,25,,{}
+cat_no_neighbors,cat,history_positive_hours_14d,26,,{}
+cat_no_neighbors,cat,history_active_days_14d,27,,{}
+cat_no_neighbors,cat,history_window_coverage_14d,28,,{}
+cat_no_neighbors,cat,history_known_hours_30d,29,,{}
+cat_no_neighbors,cat,history_positive_hours_30d,30,,{}
+cat_no_neighbors,cat,history_active_days_30d,31,,{}
+cat_no_neighbors,cat,history_window_coverage_30d,32,,{}
+cat_no_neighbors,cat,history_known_hours_60d,33,,{}
+cat_no_neighbors,cat,history_positive_hours_60d,34,,{}
+cat_no_neighbors,cat,history_active_days_60d,35,,{}
+cat_no_neighbors,cat,history_window_coverage_60d,36,,{}
+cat_no_neighbors,cat,station_age_days,37,,{}
+cat_no_neighbors,cat,activity_mean_delta_14d_30d,38,,{}
+cat_no_neighbors,cat,activity_positive_rate_delta_14d_30d,39,,{}
+cat_no_neighbors,cat,activity_mean_delta_30d_60d,40,,{}
+cat_no_neighbors,cat,activity_positive_rate_delta_30d_60d,41,,{}
+cat_no_neighbors,cat,hour_mean_30d,42,,{}
+cat_no_neighbors,cat,hour_median_30d,43,,{}
+cat_no_neighbors,cat,hour_std_30d,44,,{}
+cat_no_neighbors,cat,hour_p90_30d,45,,{}
+cat_no_neighbors,cat,hour_positive_rate_30d,46,,{}
+cat_no_neighbors,cat,hour_positive_mean_30d,47,,{}
+cat_no_neighbors,cat,hour_known_hours_30d,48,,{}
+cat_no_neighbors,cat,hour_positive_hours_30d,49,,{}
+cat_no_neighbors,cat,hour_mean_60d,50,,{}
+cat_no_neighbors,cat,hour_median_60d,51,,{}
+cat_no_neighbors,cat,hour_std_60d,52,,{}
+cat_no_neighbors,cat,hour_p90_60d,53,,{}
+cat_no_neighbors,cat,hour_positive_rate_60d,54,,{}
+cat_no_neighbors,cat,hour_positive_mean_60d,55,,{}
+cat_no_neighbors,cat,hour_known_hours_60d,56,,{}
+cat_no_neighbors,cat,hour_positive_hours_60d,57,,{}
+cat_no_neighbors,cat,day_type_hour_mean_30d,58,,{}
+cat_no_neighbors,cat,day_type_hour_median_30d,59,,{}
+cat_no_neighbors,cat,day_type_hour_std_30d,60,,{}
+cat_no_neighbors,cat,day_type_hour_p90_30d,61,,{}
+cat_no_neighbors,cat,day_type_hour_positive_rate_30d,62,,{}
+cat_no_neighbors,cat,day_type_hour_positive_mean_30d,63,,{}
+cat_no_neighbors,cat,day_type_hour_known_hours_30d,64,,{}
+cat_no_neighbors,cat,day_type_hour_positive_hours_30d,65,,{}
+cat_no_neighbors,cat,hour_mean_shrink_30d,66,,{}
+cat_no_neighbors,cat,day_type_hour_mean_shrink_30d,67,,{}
+cat_no_neighbors,cat,session_starts_mean_30d,68,,{}
+cat_no_neighbors,cat,session_ends_mean_30d,69,,{}
+cat_no_neighbors,cat,active_devices_mean_30d,70,,{}
+cat_no_neighbors,cat,unique_devices_hour_mean_30d,71,,{}
+cat_no_neighbors,cat,unique_devices_window_30d,72,,{}
+cat_no_neighbors,cat,duration_count_30d,73,,{}
+cat_no_neighbors,cat,duration_mean_seconds_30d,74,,{}
+cat_no_neighbors,cat,duration_median_seconds_30d,75,,{}
+cat_no_neighbors,cat,duration_std_seconds_30d,76,,{}
+cat_no_neighbors,cat,duration_p90_seconds_30d,77,,{}
+cat_no_neighbors,cat,hour_duration_count_30d,78,,{}
+cat_no_neighbors,cat,hour_duration_mean_seconds_30d,79,,{}
+cat_no_neighbors,cat,hour_duration_median_seconds_30d,80,,{}
+cat_no_neighbors,cat,hour,81,,{}
+cat_no_neighbors,cat,day_of_week,82,,{}
+cat_no_neighbors,cat,is_weekend,83,,{}
+cat_no_neighbors,cat,hour_sin,84,,{}
+cat_no_neighbors,cat,hour_cos,85,,{}
+cat_no_neighbors,cat,dow_sin,86,,{}
+cat_no_neighbors,cat,dow_cos,87,,{}
+cat_no_neighbors,cat,latitude,88,,{}
+cat_no_neighbors,cat,longitude,89,,{}
+two_99,two,activity_mean_14d,1,"(200, 200)",{}
+two_99,two,activity_median_14d,2,"(200, 200)",{}
+two_99,two,activity_std_14d,3,"(200, 200)",{}
+two_99,two,activity_p90_14d,4,"(200, 200)",{}
+two_99,two,activity_positive_rate_14d,5,"(200, 200)",{}
+two_99,two,activity_positive_mean_14d,6,"(200, 200)",{}
+two_99,two,peak_mean_14d,7,"(200, 200)",{}
+two_99,two,peak_max_14d,8,"(200, 200)",{}
+two_99,two,activity_mean_30d,9,"(200, 200)",{}
+two_99,two,activity_median_30d,10,"(200, 200)",{}
+two_99,two,activity_std_30d,11,"(200, 200)",{}
+two_99,two,activity_p90_30d,12,"(200, 200)",{}
+two_99,two,activity_positive_rate_30d,13,"(200, 200)",{}
+two_99,two,activity_positive_mean_30d,14,"(200, 200)",{}
+two_99,two,peak_mean_30d,15,"(200, 200)",{}
+two_99,two,peak_max_30d,16,"(200, 200)",{}
+two_99,two,activity_mean_60d,17,"(200, 200)",{}
+two_99,two,activity_median_60d,18,"(200, 200)",{}
+two_99,two,activity_std_60d,19,"(200, 200)",{}
+two_99,two,activity_p90_60d,20,"(200, 200)",{}
+two_99,two,activity_positive_rate_60d,21,"(200, 200)",{}
+two_99,two,activity_positive_mean_60d,22,"(200, 200)",{}
+two_99,two,peak_mean_60d,23,"(200, 200)",{}
+two_99,two,peak_max_60d,24,"(200, 200)",{}
+two_99,two,history_known_hours_14d,25,"(200, 200)",{}
+two_99,two,history_positive_hours_14d,26,"(200, 200)",{}
+two_99,two,history_active_days_14d,27,"(200, 200)",{}
+two_99,two,history_window_coverage_14d,28,"(200, 200)",{}
+two_99,two,history_known_hours_30d,29,"(200, 200)",{}
+two_99,two,history_positive_hours_30d,30,"(200, 200)",{}
+two_99,two,history_active_days_30d,31,"(200, 200)",{}
+two_99,two,history_window_coverage_30d,32,"(200, 200)",{}
+two_99,two,history_known_hours_60d,33,"(200, 200)",{}
+two_99,two,history_positive_hours_60d,34,"(200, 200)",{}
+two_99,two,history_active_days_60d,35,"(200, 200)",{}
+two_99,two,history_window_coverage_60d,36,"(200, 200)",{}
+two_99,two,station_age_days,37,"(200, 200)",{}
+two_99,two,activity_mean_delta_14d_30d,38,"(200, 200)",{}
+two_99,two,activity_positive_rate_delta_14d_30d,39,"(200, 200)",{}
+two_99,two,activity_mean_delta_30d_60d,40,"(200, 200)",{}
+two_99,two,activity_positive_rate_delta_30d_60d,41,"(200, 200)",{}
+two_99,two,hour_mean_30d,42,"(200, 200)",{}
+two_99,two,hour_median_30d,43,"(200, 200)",{}
+two_99,two,hour_std_30d,44,"(200, 200)",{}
+two_99,two,hour_p90_30d,45,"(200, 200)",{}
+two_99,two,hour_positive_rate_30d,46,"(200, 200)",{}
+two_99,two,hour_positive_mean_30d,47,"(200, 200)",{}
+two_99,two,hour_known_hours_30d,48,"(200, 200)",{}
+two_99,two,hour_positive_hours_30d,49,"(200, 200)",{}
+two_99,two,hour_mean_60d,50,"(200, 200)",{}
+two_99,two,hour_median_60d,51,"(200, 200)",{}
+two_99,two,hour_std_60d,52,"(200, 200)",{}
+two_99,two,hour_p90_60d,53,"(200, 200)",{}
+two_99,two,hour_positive_rate_60d,54,"(200, 200)",{}
+two_99,two,hour_positive_mean_60d,55,"(200, 200)",{}
+two_99,two,hour_known_hours_60d,56,"(200, 200)",{}
+two_99,two,hour_positive_hours_60d,57,"(200, 200)",{}
+two_99,two,day_type_hour_mean_30d,58,"(200, 200)",{}
+two_99,two,day_type_hour_median_30d,59,"(200, 200)",{}
+two_99,two,day_type_hour_std_30d,60,"(200, 200)",{}
+two_99,two,day_type_hour_p90_30d,61,"(200, 200)",{}
+two_99,two,day_type_hour_positive_rate_30d,62,"(200, 200)",{}
+two_99,two,day_type_hour_positive_mean_30d,63,"(200, 200)",{}
+two_99,two,day_type_hour_known_hours_30d,64,"(200, 200)",{}
+two_99,two,day_type_hour_positive_hours_30d,65,"(200, 200)",{}
+two_99,two,hour_mean_shrink_30d,66,"(200, 200)",{}
+two_99,two,day_type_hour_mean_shrink_30d,67,"(200, 200)",{}
+two_99,two,session_starts_mean_30d,68,"(200, 200)",{}
+two_99,two,session_ends_mean_30d,69,"(200, 200)",{}
+two_99,two,active_devices_mean_30d,70,"(200, 200)",{}
+two_99,two,unique_devices_hour_mean_30d,71,"(200, 200)",{}
+two_99,two,unique_devices_window_30d,72,"(200, 200)",{}
+two_99,two,duration_count_30d,73,"(200, 200)",{}
+two_99,two,duration_mean_seconds_30d,74,"(200, 200)",{}
+two_99,two,duration_median_seconds_30d,75,"(200, 200)",{}
+two_99,two,duration_std_seconds_30d,76,"(200, 200)",{}
+two_99,two,duration_p90_seconds_30d,77,"(200, 200)",{}
+two_99,two,hour_duration_count_30d,78,"(200, 200)",{}
+two_99,two,hour_duration_mean_seconds_30d,79,"(200, 200)",{}
+two_99,two,hour_duration_median_seconds_30d,80,"(200, 200)",{}
+two_99,two,hour,81,"(200, 200)",{}
+two_99,two,day_of_week,82,"(200, 200)",{}
+two_99,two,is_weekend,83,"(200, 200)",{}
+two_99,two,hour_sin,84,"(200, 200)",{}
+two_99,two,hour_cos,85,"(200, 200)",{}
+two_99,two,dow_sin,86,"(200, 200)",{}
+two_99,two,dow_cos,87,"(200, 200)",{}
+two_99,two,latitude,88,"(200, 200)",{}
+two_99,two,longitude,89,"(200, 200)",{}
+two_99,two,spatial_nearest_distance_km,90,"(200, 200)",{}
+two_99,two,spatial_5th_distance_km,91,"(200, 200)",{}
+two_99,two,spatial_neighbors_500m,92,"(200, 200)",{}
+two_99,two,spatial_neighbors_2km,93,"(200, 200)",{}
+two_99,two,neighbor_activity_mean_30d,94,"(200, 200)",{}
+two_99,two,neighbor_activity_std_30d,95,"(200, 200)",{}
+two_99,two,neighbor_positive_rate_mean_30d,96,"(200, 200)",{}
+two_99,two,neighbor_history_count_30d,97,"(200, 200)",{}
+two_99,two,neighbor_day_type_hour_mean_shrink_30d,98,"(200, 200)",{}
+two_99,two,neighbor_day_type_hour_std_shrink_30d,99,"(200, 200)",{}
+cat_d4_n200,cat,activity_mean_14d,1,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,activity_median_14d,2,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,activity_std_14d,3,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,activity_p90_14d,4,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,activity_positive_rate_14d,5,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,activity_positive_mean_14d,6,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,peak_mean_14d,7,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,peak_max_14d,8,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,activity_mean_30d,9,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,activity_median_30d,10,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,activity_std_30d,11,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,activity_p90_30d,12,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,activity_positive_rate_30d,13,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,activity_positive_mean_30d,14,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,peak_mean_30d,15,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,peak_max_30d,16,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,activity_mean_60d,17,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,activity_median_60d,18,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,activity_std_60d,19,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,activity_p90_60d,20,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,activity_positive_rate_60d,21,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,activity_positive_mean_60d,22,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,peak_mean_60d,23,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,peak_max_60d,24,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,history_known_hours_14d,25,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,history_positive_hours_14d,26,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,history_active_days_14d,27,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,history_window_coverage_14d,28,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,history_known_hours_30d,29,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,history_positive_hours_30d,30,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,history_active_days_30d,31,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,history_window_coverage_30d,32,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,history_known_hours_60d,33,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,history_positive_hours_60d,34,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,history_active_days_60d,35,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,history_window_coverage_60d,36,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,station_age_days,37,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,activity_mean_delta_14d_30d,38,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,activity_positive_rate_delta_14d_30d,39,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,activity_mean_delta_30d_60d,40,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,activity_positive_rate_delta_30d_60d,41,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,hour_mean_30d,42,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,hour_median_30d,43,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,hour_std_30d,44,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,hour_p90_30d,45,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,hour_positive_rate_30d,46,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,hour_positive_mean_30d,47,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,hour_known_hours_30d,48,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,hour_positive_hours_30d,49,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,hour_mean_60d,50,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,hour_median_60d,51,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,hour_std_60d,52,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,hour_p90_60d,53,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,hour_positive_rate_60d,54,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,hour_positive_mean_60d,55,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,hour_known_hours_60d,56,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,hour_positive_hours_60d,57,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,day_type_hour_mean_30d,58,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,day_type_hour_median_30d,59,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,day_type_hour_std_30d,60,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,day_type_hour_p90_30d,61,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,day_type_hour_positive_rate_30d,62,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,day_type_hour_positive_mean_30d,63,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,day_type_hour_known_hours_30d,64,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,day_type_hour_positive_hours_30d,65,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,hour_mean_shrink_30d,66,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,day_type_hour_mean_shrink_30d,67,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,session_starts_mean_30d,68,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,session_ends_mean_30d,69,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,active_devices_mean_30d,70,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,unique_devices_hour_mean_30d,71,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,unique_devices_window_30d,72,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,hour,73,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,day_of_week,74,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,is_weekend,75,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,hour_sin,76,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,hour_cos,77,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,dow_sin,78,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,dow_cos,79,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,latitude,80,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,longitude,81,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,spatial_nearest_distance_km,82,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,spatial_5th_distance_km,83,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,spatial_neighbors_500m,84,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,spatial_neighbors_2km,85,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,neighbor_activity_mean_30d,86,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,neighbor_activity_std_30d,87,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,neighbor_positive_rate_mean_30d,88,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,neighbor_history_count_30d,89,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,neighbor_day_type_hour_mean_shrink_30d,90,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n200,cat,neighbor_day_type_hour_std_shrink_30d,91,,"{'depth': 4, 'iterations': 200}"
+cat_d4_n400,cat,activity_mean_14d,1,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,activity_median_14d,2,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,activity_std_14d,3,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,activity_p90_14d,4,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,activity_positive_rate_14d,5,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,activity_positive_mean_14d,6,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,peak_mean_14d,7,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,peak_max_14d,8,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,activity_mean_30d,9,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,activity_median_30d,10,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,activity_std_30d,11,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,activity_p90_30d,12,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,activity_positive_rate_30d,13,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,activity_positive_mean_30d,14,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,peak_mean_30d,15,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,peak_max_30d,16,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,activity_mean_60d,17,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,activity_median_60d,18,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,activity_std_60d,19,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,activity_p90_60d,20,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,activity_positive_rate_60d,21,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,activity_positive_mean_60d,22,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,peak_mean_60d,23,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,peak_max_60d,24,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,history_known_hours_14d,25,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,history_positive_hours_14d,26,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,history_active_days_14d,27,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,history_window_coverage_14d,28,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,history_known_hours_30d,29,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,history_positive_hours_30d,30,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,history_active_days_30d,31,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,history_window_coverage_30d,32,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,history_known_hours_60d,33,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,history_positive_hours_60d,34,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,history_active_days_60d,35,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,history_window_coverage_60d,36,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,station_age_days,37,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,activity_mean_delta_14d_30d,38,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,activity_positive_rate_delta_14d_30d,39,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,activity_mean_delta_30d_60d,40,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,activity_positive_rate_delta_30d_60d,41,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,hour_mean_30d,42,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,hour_median_30d,43,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,hour_std_30d,44,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,hour_p90_30d,45,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,hour_positive_rate_30d,46,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,hour_positive_mean_30d,47,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,hour_known_hours_30d,48,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,hour_positive_hours_30d,49,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,hour_mean_60d,50,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,hour_median_60d,51,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,hour_std_60d,52,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,hour_p90_60d,53,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,hour_positive_rate_60d,54,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,hour_positive_mean_60d,55,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,hour_known_hours_60d,56,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,hour_positive_hours_60d,57,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,day_type_hour_mean_30d,58,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,day_type_hour_median_30d,59,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,day_type_hour_std_30d,60,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,day_type_hour_p90_30d,61,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,day_type_hour_positive_rate_30d,62,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,day_type_hour_positive_mean_30d,63,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,day_type_hour_known_hours_30d,64,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,day_type_hour_positive_hours_30d,65,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,hour_mean_shrink_30d,66,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,day_type_hour_mean_shrink_30d,67,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,session_starts_mean_30d,68,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,session_ends_mean_30d,69,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,active_devices_mean_30d,70,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,unique_devices_hour_mean_30d,71,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,unique_devices_window_30d,72,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,hour,73,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,day_of_week,74,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,is_weekend,75,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,hour_sin,76,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,hour_cos,77,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,dow_sin,78,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,dow_cos,79,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,latitude,80,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,longitude,81,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,spatial_nearest_distance_km,82,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,spatial_5th_distance_km,83,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,spatial_neighbors_500m,84,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,spatial_neighbors_2km,85,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,neighbor_activity_mean_30d,86,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,neighbor_activity_std_30d,87,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,neighbor_positive_rate_mean_30d,88,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,neighbor_history_count_30d,89,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,neighbor_day_type_hour_mean_shrink_30d,90,,"{'depth': 4, 'iterations': 400}"
+cat_d4_n400,cat,neighbor_day_type_hour_std_shrink_30d,91,,"{'depth': 4, 'iterations': 400}"
+cat_d6_n400,cat,activity_mean_14d,1,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,activity_median_14d,2,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,activity_std_14d,3,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,activity_p90_14d,4,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,activity_positive_rate_14d,5,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,activity_positive_mean_14d,6,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,peak_mean_14d,7,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,peak_max_14d,8,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,activity_mean_30d,9,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,activity_median_30d,10,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,activity_std_30d,11,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,activity_p90_30d,12,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,activity_positive_rate_30d,13,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,activity_positive_mean_30d,14,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,peak_mean_30d,15,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,peak_max_30d,16,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,activity_mean_60d,17,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,activity_median_60d,18,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,activity_std_60d,19,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,activity_p90_60d,20,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,activity_positive_rate_60d,21,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,activity_positive_mean_60d,22,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,peak_mean_60d,23,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,peak_max_60d,24,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,history_known_hours_14d,25,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,history_positive_hours_14d,26,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,history_active_days_14d,27,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,history_window_coverage_14d,28,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,history_known_hours_30d,29,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,history_positive_hours_30d,30,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,history_active_days_30d,31,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,history_window_coverage_30d,32,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,history_known_hours_60d,33,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,history_positive_hours_60d,34,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,history_active_days_60d,35,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,history_window_coverage_60d,36,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,station_age_days,37,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,activity_mean_delta_14d_30d,38,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,activity_positive_rate_delta_14d_30d,39,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,activity_mean_delta_30d_60d,40,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,activity_positive_rate_delta_30d_60d,41,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,hour_mean_30d,42,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,hour_median_30d,43,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,hour_std_30d,44,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,hour_p90_30d,45,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,hour_positive_rate_30d,46,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,hour_positive_mean_30d,47,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,hour_known_hours_30d,48,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,hour_positive_hours_30d,49,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,hour_mean_60d,50,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,hour_median_60d,51,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,hour_std_60d,52,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,hour_p90_60d,53,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,hour_positive_rate_60d,54,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,hour_positive_mean_60d,55,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,hour_known_hours_60d,56,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,hour_positive_hours_60d,57,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,day_type_hour_mean_30d,58,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,day_type_hour_median_30d,59,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,day_type_hour_std_30d,60,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,day_type_hour_p90_30d,61,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,day_type_hour_positive_rate_30d,62,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,day_type_hour_positive_mean_30d,63,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,day_type_hour_known_hours_30d,64,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,day_type_hour_positive_hours_30d,65,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,hour_mean_shrink_30d,66,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,day_type_hour_mean_shrink_30d,67,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,session_starts_mean_30d,68,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,session_ends_mean_30d,69,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,active_devices_mean_30d,70,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,unique_devices_hour_mean_30d,71,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,unique_devices_window_30d,72,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,hour,73,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,day_of_week,74,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,is_weekend,75,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,hour_sin,76,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,hour_cos,77,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,dow_sin,78,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,dow_cos,79,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,latitude,80,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,longitude,81,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,spatial_nearest_distance_km,82,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,spatial_5th_distance_km,83,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,spatial_neighbors_500m,84,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,spatial_neighbors_2km,85,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,neighbor_activity_mean_30d,86,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,neighbor_activity_std_30d,87,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,neighbor_positive_rate_mean_30d,88,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,neighbor_history_count_30d,89,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,neighbor_day_type_hour_mean_shrink_30d,90,,"{'depth': 6, 'iterations': 400}"
+cat_d6_n400,cat,neighbor_day_type_hour_std_shrink_30d,91,,"{'depth': 6, 'iterations': 400}"
+two_91_200_200,two,activity_mean_14d,1,"(200, 200)",{}
+two_91_200_200,two,activity_median_14d,2,"(200, 200)",{}
+two_91_200_200,two,activity_std_14d,3,"(200, 200)",{}
+two_91_200_200,two,activity_p90_14d,4,"(200, 200)",{}
+two_91_200_200,two,activity_positive_rate_14d,5,"(200, 200)",{}
+two_91_200_200,two,activity_positive_mean_14d,6,"(200, 200)",{}
+two_91_200_200,two,peak_mean_14d,7,"(200, 200)",{}
+two_91_200_200,two,peak_max_14d,8,"(200, 200)",{}
+two_91_200_200,two,activity_mean_30d,9,"(200, 200)",{}
+two_91_200_200,two,activity_median_30d,10,"(200, 200)",{}
+two_91_200_200,two,activity_std_30d,11,"(200, 200)",{}
+two_91_200_200,two,activity_p90_30d,12,"(200, 200)",{}
+two_91_200_200,two,activity_positive_rate_30d,13,"(200, 200)",{}
+two_91_200_200,two,activity_positive_mean_30d,14,"(200, 200)",{}
+two_91_200_200,two,peak_mean_30d,15,"(200, 200)",{}
+two_91_200_200,two,peak_max_30d,16,"(200, 200)",{}
+two_91_200_200,two,activity_mean_60d,17,"(200, 200)",{}
+two_91_200_200,two,activity_median_60d,18,"(200, 200)",{}
+two_91_200_200,two,activity_std_60d,19,"(200, 200)",{}
+two_91_200_200,two,activity_p90_60d,20,"(200, 200)",{}
+two_91_200_200,two,activity_positive_rate_60d,21,"(200, 200)",{}
+two_91_200_200,two,activity_positive_mean_60d,22,"(200, 200)",{}
+two_91_200_200,two,peak_mean_60d,23,"(200, 200)",{}
+two_91_200_200,two,peak_max_60d,24,"(200, 200)",{}
+two_91_200_200,two,history_known_hours_14d,25,"(200, 200)",{}
+two_91_200_200,two,history_positive_hours_14d,26,"(200, 200)",{}
+two_91_200_200,two,history_active_days_14d,27,"(200, 200)",{}
+two_91_200_200,two,history_window_coverage_14d,28,"(200, 200)",{}
+two_91_200_200,two,history_known_hours_30d,29,"(200, 200)",{}
+two_91_200_200,two,history_positive_hours_30d,30,"(200, 200)",{}
+two_91_200_200,two,history_active_days_30d,31,"(200, 200)",{}
+two_91_200_200,two,history_window_coverage_30d,32,"(200, 200)",{}
+two_91_200_200,two,history_known_hours_60d,33,"(200, 200)",{}
+two_91_200_200,two,history_positive_hours_60d,34,"(200, 200)",{}
+two_91_200_200,two,history_active_days_60d,35,"(200, 200)",{}
+two_91_200_200,two,history_window_coverage_60d,36,"(200, 200)",{}
+two_91_200_200,two,station_age_days,37,"(200, 200)",{}
+two_91_200_200,two,activity_mean_delta_14d_30d,38,"(200, 200)",{}
+two_91_200_200,two,activity_positive_rate_delta_14d_30d,39,"(200, 200)",{}
+two_91_200_200,two,activity_mean_delta_30d_60d,40,"(200, 200)",{}
+two_91_200_200,two,activity_positive_rate_delta_30d_60d,41,"(200, 200)",{}
+two_91_200_200,two,hour_mean_30d,42,"(200, 200)",{}
+two_91_200_200,two,hour_median_30d,43,"(200, 200)",{}
+two_91_200_200,two,hour_std_30d,44,"(200, 200)",{}
+two_91_200_200,two,hour_p90_30d,45,"(200, 200)",{}
+two_91_200_200,two,hour_positive_rate_30d,46,"(200, 200)",{}
+two_91_200_200,two,hour_positive_mean_30d,47,"(200, 200)",{}
+two_91_200_200,two,hour_known_hours_30d,48,"(200, 200)",{}
+two_91_200_200,two,hour_positive_hours_30d,49,"(200, 200)",{}
+two_91_200_200,two,hour_mean_60d,50,"(200, 200)",{}
+two_91_200_200,two,hour_median_60d,51,"(200, 200)",{}
+two_91_200_200,two,hour_std_60d,52,"(200, 200)",{}
+two_91_200_200,two,hour_p90_60d,53,"(200, 200)",{}
+two_91_200_200,two,hour_positive_rate_60d,54,"(200, 200)",{}
+two_91_200_200,two,hour_positive_mean_60d,55,"(200, 200)",{}
+two_91_200_200,two,hour_known_hours_60d,56,"(200, 200)",{}
+two_91_200_200,two,hour_positive_hours_60d,57,"(200, 200)",{}
+two_91_200_200,two,day_type_hour_mean_30d,58,"(200, 200)",{}
+two_91_200_200,two,day_type_hour_median_30d,59,"(200, 200)",{}
+two_91_200_200,two,day_type_hour_std_30d,60,"(200, 200)",{}
+two_91_200_200,two,day_type_hour_p90_30d,61,"(200, 200)",{}
+two_91_200_200,two,day_type_hour_positive_rate_30d,62,"(200, 200)",{}
+two_91_200_200,two,day_type_hour_positive_mean_30d,63,"(200, 200)",{}
+two_91_200_200,two,day_type_hour_known_hours_30d,64,"(200, 200)",{}
+two_91_200_200,two,day_type_hour_positive_hours_30d,65,"(200, 200)",{}
+two_91_200_200,two,hour_mean_shrink_30d,66,"(200, 200)",{}
+two_91_200_200,two,day_type_hour_mean_shrink_30d,67,"(200, 200)",{}
+two_91_200_200,two,session_starts_mean_30d,68,"(200, 200)",{}
+two_91_200_200,two,session_ends_mean_30d,69,"(200, 200)",{}
+two_91_200_200,two,active_devices_mean_30d,70,"(200, 200)",{}
+two_91_200_200,two,unique_devices_hour_mean_30d,71,"(200, 200)",{}
+two_91_200_200,two,unique_devices_window_30d,72,"(200, 200)",{}
+two_91_200_200,two,hour,73,"(200, 200)",{}
+two_91_200_200,two,day_of_week,74,"(200, 200)",{}
+two_91_200_200,two,is_weekend,75,"(200, 200)",{}
+two_91_200_200,two,hour_sin,76,"(200, 200)",{}
+two_91_200_200,two,hour_cos,77,"(200, 200)",{}
+two_91_200_200,two,dow_sin,78,"(200, 200)",{}
+two_91_200_200,two,dow_cos,79,"(200, 200)",{}
+two_91_200_200,two,latitude,80,"(200, 200)",{}
+two_91_200_200,two,longitude,81,"(200, 200)",{}
+two_91_200_200,two,spatial_nearest_distance_km,82,"(200, 200)",{}
+two_91_200_200,two,spatial_5th_distance_km,83,"(200, 200)",{}
+two_91_200_200,two,spatial_neighbors_500m,84,"(200, 200)",{}
+two_91_200_200,two,spatial_neighbors_2km,85,"(200, 200)",{}
+two_91_200_200,two,neighbor_activity_mean_30d,86,"(200, 200)",{}
+two_91_200_200,two,neighbor_activity_std_30d,87,"(200, 200)",{}
+two_91_200_200,two,neighbor_positive_rate_mean_30d,88,"(200, 200)",{}
+two_91_200_200,two,neighbor_history_count_30d,89,"(200, 200)",{}
+two_91_200_200,two,neighbor_day_type_hour_mean_shrink_30d,90,"(200, 200)",{}
+two_91_200_200,two,neighbor_day_type_hour_std_shrink_30d,91,"(200, 200)",{}
+two_91_100_100,two,activity_mean_14d,1,"(100, 100)",{}
+two_91_100_100,two,activity_median_14d,2,"(100, 100)",{}
+two_91_100_100,two,activity_std_14d,3,"(100, 100)",{}
+two_91_100_100,two,activity_p90_14d,4,"(100, 100)",{}
+two_91_100_100,two,activity_positive_rate_14d,5,"(100, 100)",{}
+two_91_100_100,two,activity_positive_mean_14d,6,"(100, 100)",{}
+two_91_100_100,two,peak_mean_14d,7,"(100, 100)",{}
+two_91_100_100,two,peak_max_14d,8,"(100, 100)",{}
+two_91_100_100,two,activity_mean_30d,9,"(100, 100)",{}
+two_91_100_100,two,activity_median_30d,10,"(100, 100)",{}
+two_91_100_100,two,activity_std_30d,11,"(100, 100)",{}
+two_91_100_100,two,activity_p90_30d,12,"(100, 100)",{}
+two_91_100_100,two,activity_positive_rate_30d,13,"(100, 100)",{}
+two_91_100_100,two,activity_positive_mean_30d,14,"(100, 100)",{}
+two_91_100_100,two,peak_mean_30d,15,"(100, 100)",{}
+two_91_100_100,two,peak_max_30d,16,"(100, 100)",{}
+two_91_100_100,two,activity_mean_60d,17,"(100, 100)",{}
+two_91_100_100,two,activity_median_60d,18,"(100, 100)",{}
+two_91_100_100,two,activity_std_60d,19,"(100, 100)",{}
+two_91_100_100,two,activity_p90_60d,20,"(100, 100)",{}
+two_91_100_100,two,activity_positive_rate_60d,21,"(100, 100)",{}
+two_91_100_100,two,activity_positive_mean_60d,22,"(100, 100)",{}
+two_91_100_100,two,peak_mean_60d,23,"(100, 100)",{}
+two_91_100_100,two,peak_max_60d,24,"(100, 100)",{}
+two_91_100_100,two,history_known_hours_14d,25,"(100, 100)",{}
+two_91_100_100,two,history_positive_hours_14d,26,"(100, 100)",{}
+two_91_100_100,two,history_active_days_14d,27,"(100, 100)",{}
+two_91_100_100,two,history_window_coverage_14d,28,"(100, 100)",{}
+two_91_100_100,two,history_known_hours_30d,29,"(100, 100)",{}
+two_91_100_100,two,history_positive_hours_30d,30,"(100, 100)",{}
+two_91_100_100,two,history_active_days_30d,31,"(100, 100)",{}
+two_91_100_100,two,history_window_coverage_30d,32,"(100, 100)",{}
+two_91_100_100,two,history_known_hours_60d,33,"(100, 100)",{}
+two_91_100_100,two,history_positive_hours_60d,34,"(100, 100)",{}
+two_91_100_100,two,history_active_days_60d,35,"(100, 100)",{}
+two_91_100_100,two,history_window_coverage_60d,36,"(100, 100)",{}
+two_91_100_100,two,station_age_days,37,"(100, 100)",{}
+two_91_100_100,two,activity_mean_delta_14d_30d,38,"(100, 100)",{}
+two_91_100_100,two,activity_positive_rate_delta_14d_30d,39,"(100, 100)",{}
+two_91_100_100,two,activity_mean_delta_30d_60d,40,"(100, 100)",{}
+two_91_100_100,two,activity_positive_rate_delta_30d_60d,41,"(100, 100)",{}
+two_91_100_100,two,hour_mean_30d,42,"(100, 100)",{}
+two_91_100_100,two,hour_median_30d,43,"(100, 100)",{}
+two_91_100_100,two,hour_std_30d,44,"(100, 100)",{}
+two_91_100_100,two,hour_p90_30d,45,"(100, 100)",{}
+two_91_100_100,two,hour_positive_rate_30d,46,"(100, 100)",{}
+two_91_100_100,two,hour_positive_mean_30d,47,"(100, 100)",{}
+two_91_100_100,two,hour_known_hours_30d,48,"(100, 100)",{}
+two_91_100_100,two,hour_positive_hours_30d,49,"(100, 100)",{}
+two_91_100_100,two,hour_mean_60d,50,"(100, 100)",{}
+two_91_100_100,two,hour_median_60d,51,"(100, 100)",{}
+two_91_100_100,two,hour_std_60d,52,"(100, 100)",{}
+two_91_100_100,two,hour_p90_60d,53,"(100, 100)",{}
+two_91_100_100,two,hour_positive_rate_60d,54,"(100, 100)",{}
+two_91_100_100,two,hour_positive_mean_60d,55,"(100, 100)",{}
+two_91_100_100,two,hour_known_hours_60d,56,"(100, 100)",{}
+two_91_100_100,two,hour_positive_hours_60d,57,"(100, 100)",{}
+two_91_100_100,two,day_type_hour_mean_30d,58,"(100, 100)",{}
+two_91_100_100,two,day_type_hour_median_30d,59,"(100, 100)",{}
+two_91_100_100,two,day_type_hour_std_30d,60,"(100, 100)",{}
+two_91_100_100,two,day_type_hour_p90_30d,61,"(100, 100)",{}
+two_91_100_100,two,day_type_hour_positive_rate_30d,62,"(100, 100)",{}
+two_91_100_100,two,day_type_hour_positive_mean_30d,63,"(100, 100)",{}
+two_91_100_100,two,day_type_hour_known_hours_30d,64,"(100, 100)",{}
+two_91_100_100,two,day_type_hour_positive_hours_30d,65,"(100, 100)",{}
+two_91_100_100,two,hour_mean_shrink_30d,66,"(100, 100)",{}
+two_91_100_100,two,day_type_hour_mean_shrink_30d,67,"(100, 100)",{}
+two_91_100_100,two,session_starts_mean_30d,68,"(100, 100)",{}
+two_91_100_100,two,session_ends_mean_30d,69,"(100, 100)",{}
+two_91_100_100,two,active_devices_mean_30d,70,"(100, 100)",{}
+two_91_100_100,two,unique_devices_hour_mean_30d,71,"(100, 100)",{}
+two_91_100_100,two,unique_devices_window_30d,72,"(100, 100)",{}
+two_91_100_100,two,hour,73,"(100, 100)",{}
+two_91_100_100,two,day_of_week,74,"(100, 100)",{}
+two_91_100_100,two,is_weekend,75,"(100, 100)",{}
+two_91_100_100,two,hour_sin,76,"(100, 100)",{}
+two_91_100_100,two,hour_cos,77,"(100, 100)",{}
+two_91_100_100,two,dow_sin,78,"(100, 100)",{}
+two_91_100_100,two,dow_cos,79,"(100, 100)",{}
+two_91_100_100,two,latitude,80,"(100, 100)",{}
+two_91_100_100,two,longitude,81,"(100, 100)",{}
+two_91_100_100,two,spatial_nearest_distance_km,82,"(100, 100)",{}
+two_91_100_100,two,spatial_5th_distance_km,83,"(100, 100)",{}
+two_91_100_100,two,spatial_neighbors_500m,84,"(100, 100)",{}
+two_91_100_100,two,spatial_neighbors_2km,85,"(100, 100)",{}
+two_91_100_100,two,neighbor_activity_mean_30d,86,"(100, 100)",{}
+two_91_100_100,two,neighbor_activity_std_30d,87,"(100, 100)",{}
+two_91_100_100,two,neighbor_positive_rate_mean_30d,88,"(100, 100)",{}
+two_91_100_100,two,neighbor_history_count_30d,89,"(100, 100)",{}
+two_91_100_100,two,neighbor_day_type_hour_mean_shrink_30d,90,"(100, 100)",{}
+two_91_100_100,two,neighbor_day_type_hour_std_shrink_30d,91,"(100, 100)",{}
+two_91_100_200,two,activity_mean_14d,1,"(100, 200)",{}
+two_91_100_200,two,activity_median_14d,2,"(100, 200)",{}
+two_91_100_200,two,activity_std_14d,3,"(100, 200)",{}
+two_91_100_200,two,activity_p90_14d,4,"(100, 200)",{}
+two_91_100_200,two,activity_positive_rate_14d,5,"(100, 200)",{}
+two_91_100_200,two,activity_positive_mean_14d,6,"(100, 200)",{}
+two_91_100_200,two,peak_mean_14d,7,"(100, 200)",{}
+two_91_100_200,two,peak_max_14d,8,"(100, 200)",{}
+two_91_100_200,two,activity_mean_30d,9,"(100, 200)",{}
+two_91_100_200,two,activity_median_30d,10,"(100, 200)",{}
+two_91_100_200,two,activity_std_30d,11,"(100, 200)",{}
+two_91_100_200,two,activity_p90_30d,12,"(100, 200)",{}
+two_91_100_200,two,activity_positive_rate_30d,13,"(100, 200)",{}
+two_91_100_200,two,activity_positive_mean_30d,14,"(100, 200)",{}
+two_91_100_200,two,peak_mean_30d,15,"(100, 200)",{}
+two_91_100_200,two,peak_max_30d,16,"(100, 200)",{}
+two_91_100_200,two,activity_mean_60d,17,"(100, 200)",{}
+two_91_100_200,two,activity_median_60d,18,"(100, 200)",{}
+two_91_100_200,two,activity_std_60d,19,"(100, 200)",{}
+two_91_100_200,two,activity_p90_60d,20,"(100, 200)",{}
+two_91_100_200,two,activity_positive_rate_60d,21,"(100, 200)",{}
+two_91_100_200,two,activity_positive_mean_60d,22,"(100, 200)",{}
+two_91_100_200,two,peak_mean_60d,23,"(100, 200)",{}
+two_91_100_200,two,peak_max_60d,24,"(100, 200)",{}
+two_91_100_200,two,history_known_hours_14d,25,"(100, 200)",{}
+two_91_100_200,two,history_positive_hours_14d,26,"(100, 200)",{}
+two_91_100_200,two,history_active_days_14d,27,"(100, 200)",{}
+two_91_100_200,two,history_window_coverage_14d,28,"(100, 200)",{}
+two_91_100_200,two,history_known_hours_30d,29,"(100, 200)",{}
+two_91_100_200,two,history_positive_hours_30d,30,"(100, 200)",{}
+two_91_100_200,two,history_active_days_30d,31,"(100, 200)",{}
+two_91_100_200,two,history_window_coverage_30d,32,"(100, 200)",{}
+two_91_100_200,two,history_known_hours_60d,33,"(100, 200)",{}
+two_91_100_200,two,history_positive_hours_60d,34,"(100, 200)",{}
+two_91_100_200,two,history_active_days_60d,35,"(100, 200)",{}
+two_91_100_200,two,history_window_coverage_60d,36,"(100, 200)",{}
+two_91_100_200,two,station_age_days,37,"(100, 200)",{}
+two_91_100_200,two,activity_mean_delta_14d_30d,38,"(100, 200)",{}
+two_91_100_200,two,activity_positive_rate_delta_14d_30d,39,"(100, 200)",{}
+two_91_100_200,two,activity_mean_delta_30d_60d,40,"(100, 200)",{}
+two_91_100_200,two,activity_positive_rate_delta_30d_60d,41,"(100, 200)",{}
+two_91_100_200,two,hour_mean_30d,42,"(100, 200)",{}
+two_91_100_200,two,hour_median_30d,43,"(100, 200)",{}
+two_91_100_200,two,hour_std_30d,44,"(100, 200)",{}
+two_91_100_200,two,hour_p90_30d,45,"(100, 200)",{}
+two_91_100_200,two,hour_positive_rate_30d,46,"(100, 200)",{}
+two_91_100_200,two,hour_positive_mean_30d,47,"(100, 200)",{}
+two_91_100_200,two,hour_known_hours_30d,48,"(100, 200)",{}
+two_91_100_200,two,hour_positive_hours_30d,49,"(100, 200)",{}
+two_91_100_200,two,hour_mean_60d,50,"(100, 200)",{}
+two_91_100_200,two,hour_median_60d,51,"(100, 200)",{}
+two_91_100_200,two,hour_std_60d,52,"(100, 200)",{}
+two_91_100_200,two,hour_p90_60d,53,"(100, 200)",{}
+two_91_100_200,two,hour_positive_rate_60d,54,"(100, 200)",{}
+two_91_100_200,two,hour_positive_mean_60d,55,"(100, 200)",{}
+two_91_100_200,two,hour_known_hours_60d,56,"(100, 200)",{}
+two_91_100_200,two,hour_positive_hours_60d,57,"(100, 200)",{}
+two_91_100_200,two,day_type_hour_mean_30d,58,"(100, 200)",{}
+two_91_100_200,two,day_type_hour_median_30d,59,"(100, 200)",{}
+two_91_100_200,two,day_type_hour_std_30d,60,"(100, 200)",{}
+two_91_100_200,two,day_type_hour_p90_30d,61,"(100, 200)",{}
+two_91_100_200,two,day_type_hour_positive_rate_30d,62,"(100, 200)",{}
+two_91_100_200,two,day_type_hour_positive_mean_30d,63,"(100, 200)",{}
+two_91_100_200,two,day_type_hour_known_hours_30d,64,"(100, 200)",{}
+two_91_100_200,two,day_type_hour_positive_hours_30d,65,"(100, 200)",{}
+two_91_100_200,two,hour_mean_shrink_30d,66,"(100, 200)",{}
+two_91_100_200,two,day_type_hour_mean_shrink_30d,67,"(100, 200)",{}
+two_91_100_200,two,session_starts_mean_30d,68,"(100, 200)",{}
+two_91_100_200,two,session_ends_mean_30d,69,"(100, 200)",{}
+two_91_100_200,two,active_devices_mean_30d,70,"(100, 200)",{}
+two_91_100_200,two,unique_devices_hour_mean_30d,71,"(100, 200)",{}
+two_91_100_200,two,unique_devices_window_30d,72,"(100, 200)",{}
+two_91_100_200,two,hour,73,"(100, 200)",{}
+two_91_100_200,two,day_of_week,74,"(100, 200)",{}
+two_91_100_200,two,is_weekend,75,"(100, 200)",{}
+two_91_100_200,two,hour_sin,76,"(100, 200)",{}
+two_91_100_200,two,hour_cos,77,"(100, 200)",{}
+two_91_100_200,two,dow_sin,78,"(100, 200)",{}
+two_91_100_200,two,dow_cos,79,"(100, 200)",{}
+two_91_100_200,two,latitude,80,"(100, 200)",{}
+two_91_100_200,two,longitude,81,"(100, 200)",{}
+two_91_100_200,two,spatial_nearest_distance_km,82,"(100, 200)",{}
+two_91_100_200,two,spatial_5th_distance_km,83,"(100, 200)",{}
+two_91_100_200,two,spatial_neighbors_500m,84,"(100, 200)",{}
+two_91_100_200,two,spatial_neighbors_2km,85,"(100, 200)",{}
+two_91_100_200,two,neighbor_activity_mean_30d,86,"(100, 200)",{}
+two_91_100_200,two,neighbor_activity_std_30d,87,"(100, 200)",{}
+two_91_100_200,two,neighbor_positive_rate_mean_30d,88,"(100, 200)",{}
+two_91_100_200,two,neighbor_history_count_30d,89,"(100, 200)",{}
+two_91_100_200,two,neighbor_day_type_hour_mean_shrink_30d,90,"(100, 200)",{}
+two_91_100_200,two,neighbor_day_type_hour_std_shrink_30d,91,"(100, 200)",{}
+two_91_200_100,two,activity_mean_14d,1,"(200, 100)",{}
+two_91_200_100,two,activity_median_14d,2,"(200, 100)",{}
+two_91_200_100,two,activity_std_14d,3,"(200, 100)",{}
+two_91_200_100,two,activity_p90_14d,4,"(200, 100)",{}
+two_91_200_100,two,activity_positive_rate_14d,5,"(200, 100)",{}
+two_91_200_100,two,activity_positive_mean_14d,6,"(200, 100)",{}
+two_91_200_100,two,peak_mean_14d,7,"(200, 100)",{}
+two_91_200_100,two,peak_max_14d,8,"(200, 100)",{}
+two_91_200_100,two,activity_mean_30d,9,"(200, 100)",{}
+two_91_200_100,two,activity_median_30d,10,"(200, 100)",{}
+two_91_200_100,two,activity_std_30d,11,"(200, 100)",{}
+two_91_200_100,two,activity_p90_30d,12,"(200, 100)",{}
+two_91_200_100,two,activity_positive_rate_30d,13,"(200, 100)",{}
+two_91_200_100,two,activity_positive_mean_30d,14,"(200, 100)",{}
+two_91_200_100,two,peak_mean_30d,15,"(200, 100)",{}
+two_91_200_100,two,peak_max_30d,16,"(200, 100)",{}
+two_91_200_100,two,activity_mean_60d,17,"(200, 100)",{}
+two_91_200_100,two,activity_median_60d,18,"(200, 100)",{}
+two_91_200_100,two,activity_std_60d,19,"(200, 100)",{}
+two_91_200_100,two,activity_p90_60d,20,"(200, 100)",{}
+two_91_200_100,two,activity_positive_rate_60d,21,"(200, 100)",{}
+two_91_200_100,two,activity_positive_mean_60d,22,"(200, 100)",{}
+two_91_200_100,two,peak_mean_60d,23,"(200, 100)",{}
+two_91_200_100,two,peak_max_60d,24,"(200, 100)",{}
+two_91_200_100,two,history_known_hours_14d,25,"(200, 100)",{}
+two_91_200_100,two,history_positive_hours_14d,26,"(200, 100)",{}
+two_91_200_100,two,history_active_days_14d,27,"(200, 100)",{}
+two_91_200_100,two,history_window_coverage_14d,28,"(200, 100)",{}
+two_91_200_100,two,history_known_hours_30d,29,"(200, 100)",{}
+two_91_200_100,two,history_positive_hours_30d,30,"(200, 100)",{}
+two_91_200_100,two,history_active_days_30d,31,"(200, 100)",{}
+two_91_200_100,two,history_window_coverage_30d,32,"(200, 100)",{}
+two_91_200_100,two,history_known_hours_60d,33,"(200, 100)",{}
+two_91_200_100,two,history_positive_hours_60d,34,"(200, 100)",{}
+two_91_200_100,two,history_active_days_60d,35,"(200, 100)",{}
+two_91_200_100,two,history_window_coverage_60d,36,"(200, 100)",{}
+two_91_200_100,two,station_age_days,37,"(200, 100)",{}
+two_91_200_100,two,activity_mean_delta_14d_30d,38,"(200, 100)",{}
+two_91_200_100,two,activity_positive_rate_delta_14d_30d,39,"(200, 100)",{}
+two_91_200_100,two,activity_mean_delta_30d_60d,40,"(200, 100)",{}
+two_91_200_100,two,activity_positive_rate_delta_30d_60d,41,"(200, 100)",{}
+two_91_200_100,two,hour_mean_30d,42,"(200, 100)",{}
+two_91_200_100,two,hour_median_30d,43,"(200, 100)",{}
+two_91_200_100,two,hour_std_30d,44,"(200, 100)",{}
+two_91_200_100,two,hour_p90_30d,45,"(200, 100)",{}
+two_91_200_100,two,hour_positive_rate_30d,46,"(200, 100)",{}
+two_91_200_100,two,hour_positive_mean_30d,47,"(200, 100)",{}
+two_91_200_100,two,hour_known_hours_30d,48,"(200, 100)",{}
+two_91_200_100,two,hour_positive_hours_30d,49,"(200, 100)",{}
+two_91_200_100,two,hour_mean_60d,50,"(200, 100)",{}
+two_91_200_100,two,hour_median_60d,51,"(200, 100)",{}
+two_91_200_100,two,hour_std_60d,52,"(200, 100)",{}
+two_91_200_100,two,hour_p90_60d,53,"(200, 100)",{}
+two_91_200_100,two,hour_positive_rate_60d,54,"(200, 100)",{}
+two_91_200_100,two,hour_positive_mean_60d,55,"(200, 100)",{}
+two_91_200_100,two,hour_known_hours_60d,56,"(200, 100)",{}
+two_91_200_100,two,hour_positive_hours_60d,57,"(200, 100)",{}
+two_91_200_100,two,day_type_hour_mean_30d,58,"(200, 100)",{}
+two_91_200_100,two,day_type_hour_median_30d,59,"(200, 100)",{}
+two_91_200_100,two,day_type_hour_std_30d,60,"(200, 100)",{}
+two_91_200_100,two,day_type_hour_p90_30d,61,"(200, 100)",{}
+two_91_200_100,two,day_type_hour_positive_rate_30d,62,"(200, 100)",{}
+two_91_200_100,two,day_type_hour_positive_mean_30d,63,"(200, 100)",{}
+two_91_200_100,two,day_type_hour_known_hours_30d,64,"(200, 100)",{}
+two_91_200_100,two,day_type_hour_positive_hours_30d,65,"(200, 100)",{}
+two_91_200_100,two,hour_mean_shrink_30d,66,"(200, 100)",{}
+two_91_200_100,two,day_type_hour_mean_shrink_30d,67,"(200, 100)",{}
+two_91_200_100,two,session_starts_mean_30d,68,"(200, 100)",{}
+two_91_200_100,two,session_ends_mean_30d,69,"(200, 100)",{}
+two_91_200_100,two,active_devices_mean_30d,70,"(200, 100)",{}
+two_91_200_100,two,unique_devices_hour_mean_30d,71,"(200, 100)",{}
+two_91_200_100,two,unique_devices_window_30d,72,"(200, 100)",{}
+two_91_200_100,two,hour,73,"(200, 100)",{}
+two_91_200_100,two,day_of_week,74,"(200, 100)",{}
+two_91_200_100,two,is_weekend,75,"(200, 100)",{}
+two_91_200_100,two,hour_sin,76,"(200, 100)",{}
+two_91_200_100,two,hour_cos,77,"(200, 100)",{}
+two_91_200_100,two,dow_sin,78,"(200, 100)",{}
+two_91_200_100,two,dow_cos,79,"(200, 100)",{}
+two_91_200_100,two,latitude,80,"(200, 100)",{}
+two_91_200_100,two,longitude,81,"(200, 100)",{}
+two_91_200_100,two,spatial_nearest_distance_km,82,"(200, 100)",{}
+two_91_200_100,two,spatial_5th_distance_km,83,"(200, 100)",{}
+two_91_200_100,two,spatial_neighbors_500m,84,"(200, 100)",{}
+two_91_200_100,two,spatial_neighbors_2km,85,"(200, 100)",{}
+two_91_200_100,two,neighbor_activity_mean_30d,86,"(200, 100)",{}
+two_91_200_100,two,neighbor_activity_std_30d,87,"(200, 100)",{}
+two_91_200_100,two,neighbor_positive_rate_mean_30d,88,"(200, 100)",{}
+two_91_200_100,two,neighbor_history_count_30d,89,"(200, 100)",{}
+two_91_200_100,two,neighbor_day_type_hour_mean_shrink_30d,90,"(200, 100)",{}
+two_91_200_100,two,neighbor_day_type_hour_std_shrink_30d,91,"(200, 100)",{}
