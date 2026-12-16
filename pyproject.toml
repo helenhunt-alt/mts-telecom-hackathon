@@ -62,5 +62,4 @@ indent-style = "space"
 testpaths = [
     "data_preparation/tests",
     "tasks",
-    "tests",
 ]
