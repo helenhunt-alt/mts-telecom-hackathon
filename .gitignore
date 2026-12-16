@@ -31,6 +31,8 @@ mlflow.db
 # Generated artifacts
 /artifacts/
 catboost_info/
+task1_results/
+task1_results.zip
 
 # Temporary files and logs
 *.log

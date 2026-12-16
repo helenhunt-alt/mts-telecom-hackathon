@@ -114,7 +114,7 @@
 
 | Файл | Описание |
 |---|---|
-| `tasks/04_mobility-anomalies.ipynb` | Основной ноутбук с исследованием, визуализациями и выводами |
+| `tasks/04_mobility_anomalies/04b_mobility_anomalies.ipynb` | Основной ноутбук с исследованием, визуализациями и выводами |
 | `data/processed/sessions_anomalies.parquet` | Единый итоговый датасет (6 006 171 строка) |
 | `data/processed/problem_stations_report.csv` | Агрегаты по станциям: `total`, `anomalies`, `rapid`, `anomaly_rate`, `rapid_rate` (фильтр `total >= 100`) |
 | `data/processed/hourly_anomaly_report.csv` | Агрегаты по часам: `total`, `anomalies`, `rapid`, `anomaly_rate`, `rapid_rate` |
@@ -125,6 +125,26 @@
 
 ### Окружение
 
+Из корня проекта установите зависимости:
+
 ```bash
-# Из корня проекта
 uv sync --locked
+```
+
+### Данные
+
+Для запуска необходим подготовленный датасет
+`data/processed/sessions.parquet`.
+
+Если датасет отсутствует, выполните
+[общую подготовку данных](../../data_preparation/README.md).
+
+### Запуск
+
+1. Откройте [ноутбук](04b_mobility_anomalies.ipynb).
+2. Выберите ядро Python из окружения `.venv` проекта.
+3. Убедитесь, что рабочая директория ноутбука —
+   `tasks/04_mobility_anomalies/`.
+4. Выполните все ячейки последовательно сверху вниз.
+
+Результаты сохраняются в `data/processed/`.
