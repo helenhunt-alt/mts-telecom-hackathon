@@ -1,0 +1,6 @@
+criterion,actual,minimum,passed
+rmse_improvement_pct,1.11300084999085,2.0,False
+n_improved_folds,3.0,2.0,True
+worst_fold_improvement_pct,0.755020440505372,-2.0,True
+positive_mae_improvement_pct,0.19513972879968344,-2.0,True
+profile_mae_improvement_pct,4.470324297248207,-2.0,True

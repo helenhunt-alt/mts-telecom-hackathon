@@ -1,0 +1,11 @@
+,value
+n_stations,3042.0
+n_intervals,720.0
+n_observations,2190240.0
+n_zero,1573043.0
+n_positive,617197.0
+zero_share_pct,71.82057674044854
+mean_activity,0.2939413728632479
+max_mean_activity,15.19361111111111
+max_peak_activity,20.0
+total_session_seconds,2317687749.0

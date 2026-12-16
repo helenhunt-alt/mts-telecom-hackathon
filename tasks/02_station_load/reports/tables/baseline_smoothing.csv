@@ -1,0 +1,3 @@
+original_profile,smoothed_profile,original_rmse,smoothed_rmse,rmse_improvement_pct,n_improved_folds
+historical_hour_mean_30d,historical_hour_shrink_30d,0.5038798376629878,0.5022861357597108,0.316286103184572,3
+historical_day_type_hour_mean_30d,historical_day_type_hour_shrink_30d,0.5075286195921871,0.49948248686587315,1.585355468777154,3
