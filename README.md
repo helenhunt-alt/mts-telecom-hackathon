@@ -85,7 +85,7 @@ uv run python -m pytest -q
 ```
 
 ## Документация
-
+ 
 - [Предварительный анализ данных](data_preparation/notebooks/00_data_audit.ipynb)
 - [Подготовка данных](data_preparation/README.md)
 - [Подготовленный датасет](docs/data_dictionary.md)
